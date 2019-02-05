@@ -72,9 +72,9 @@ The K3NG Keyer has been feature in the following videos.
 
 ## Building
 Check the following pages for information on constructing your own keyer.
-* [Schematics](https://github.com/k3ng/k3ng_cw_keyer/wiki/Build:-Schematic)
-* [Wiring Instructions](https://github.com/k3ng/k3ng_cw_keyer/wiki/Wiring-the-Keyer)
-* [Configuring the Software](https://github.com/k3ng/k3ng_cw_keyer/wiki/Configuring-Your-Keyer)
+* [Schematics](https://github.com/k3ng/k3ng_cw_keyer/wiki/210-Build:-Schematic)
+* [Wiring Instructions](https://github.com/k3ng/k3ng_cw_keyer/wiki/220-Build:-Wiring-the-Keyer)
+* [Configuring the Software](https://github.com/k3ng/k3ng_cw_keyer/wiki/200-Build:-Configuring-Your-Keyer)
 
 Also check out [KF4BZT's article](https://kf4bzt.wordpress.com/2015/08/06/arduino-cw-keyer-project/) for lots of hints on working with the schematic for beginners and working with the components including lots of pictures.
 
