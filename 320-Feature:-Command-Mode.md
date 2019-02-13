@@ -26,7 +26,7 @@ To _exit_ command mode, send X in CW using the paddles or just press the command
 * W - Change speed
 * X - Exit command mode (you can also press the command button (button0) to exit)
 * Z - Autospace On/Off
-* # - Play a memory without transmitting
+* \# - Play a memory without transmitting
 
 ## Options for P Command
 
