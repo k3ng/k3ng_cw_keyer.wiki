@@ -12,3 +12,4 @@ Update Hardware Profiles Documentation for recently added profiles
 * HARDWARE_YAACWK   http://i1cra.briata.org/yaacwk/  
 * HARDWARE_K5BCQ
 * HARDWARE_MEGAKEYER https://github.com/w6ipa/megakeyer
+* OpenCW keyer MK2 hardware and options
