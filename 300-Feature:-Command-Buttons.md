@@ -1,6 +1,6 @@
 # Command Buttons
 ## Hardware Setup
-The command buttons are multiplexed; a series of buttons separated by a resistor each so that they can share a single pin. The software will detect the resistance and determine which button was pushed. You must use the same value of resistor between each button. On the [schematic](https://github.com/k3ng/k3ng_cw_keyer/wiki/Build:-Schematic) these are labeled R8-R12 and are 1k by default. R7 is a resistor with a default value of 10k. If you change the value of either of these resistors you much adjust the software.
+The command buttons are multiplexed; a series of buttons separated by a resistor between each so that they can share a single analog pin. The software will detect the resistance and determine which button was pushed. You must use the same value of resistor between each button. On the [schematic](https://github.com/k3ng/k3ng_cw_keyer/wiki/Build:-Schematic) these are labeled R8-R12 and are 1k by default. R7 is a resistor with a default value of 10k. If you change the value of either of these resistors you much adjust the software.
 
 ## Configuring Software
 To enable the command buttons, uncomment this line in keyer_features_and_options.h prior to compiling:
@@ -15,7 +15,7 @@ Buttons are multiplexed on one analog line using a voltage divider.  You do not 
 
     #define analog_buttons_number_of_buttons 4
 
-Two other settings are used to define the voltage divider resitor values:
+Two other settings are used to define the voltage divider resistor values:
 
     #define analog_buttons_r1 10
     #define analog_buttons_r2 1
@@ -30,7 +30,7 @@ Do not enable FEATURE_BUTTONS unless you have the corresponding resistors on the
 
 ### DFRobot LCD Display Buttons
 
-DFRobot LCD display buttons can be used be activating the following option in your features file:
+DFRobot LCD display buttons can be used by activating the following option in your features file:
 
     #define OPTION_DFROBOT_LCD_COMMAND_BUTTONS
 
