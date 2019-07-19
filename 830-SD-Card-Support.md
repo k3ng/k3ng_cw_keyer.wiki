@@ -1,6 +1,8 @@
 # Introduction
 
-An SD card is supported through the installation of an SD shield.  The keyer provides basic file system support, somewhat like the classic DOS operating system, but with Unix style commands.  Currently some Mill Mode, Beacon, and EEPROM functions are supported in the SD functionality. 
+An SD card is supported through the installation of an SD shield.  The connection to the SD card shield assumes an SPI interface.
+The keyer provides basic file system support, somewhat like the classic DOS operating system, but with Unix style commands.
+Currently some Mill Mode, Beacon, and EEPROM functions are supported in the SD functionality. 
 
 # Configuration
 
