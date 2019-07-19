@@ -4,7 +4,7 @@ The keyer has a serial Command Line Interface (CLI) using the built in Arduino U
 
     #define COMMAND_LINE_INTERFACE
 
-Simply connect to your computer and use a terminal program such as the Arduino serial port program or Putty.  If you use the Arduino program, it’s recommended that you set it for carriage return (lower right).
+Simply connect to your computer and use a terminal program such as the Arduino serial port program or Putty.  If you use the Arduino Serial Monitor program, it’s recommended that you set it for carriage return (configured at the lower right of the Serial Monitor screen).
 
 To use the CW keyer functionality, simply type in what you want to send.  In the Arduino serial interface you will need to hit Enter to send the data to the keyer for it to start sending.  Programs like Putty will immediately send the characters and the keyer will send the code immediately as well.
 
