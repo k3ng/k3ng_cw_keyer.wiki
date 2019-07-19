@@ -10,6 +10,10 @@ To switch to Iambic B mode, use the B command in command mode or \b in the comma
 
 (An explanation of Iambic A and B can be found [here](http://wb9kzy.com/modeab.pdf).)
 
+### Single Paddle Key Support
+
+To use the keyer in single paddle mode, when in Command Mode enter a C, or from the commnad line interface enter \c.
+
 ### Straight Key Support
 
 There are two ways to use a straight key with the keyer:
