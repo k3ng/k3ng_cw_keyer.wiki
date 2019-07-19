@@ -9,9 +9,9 @@ retained.
 To use a 3x4 or 4x4 keypad: In “features and options.h”, uncomment the proper keypad
 and comment out the unused one.
 
-Only the 1 through 0 buttons are used, (0 is for memory 10) If using a 4x4 keypad, the “A,
-B, C, D #, *” keys could be used for any number of functions. Likewise, the “#, *” buttons
-can be programmed to use the 11 and 12 memories on the 3x4 keypad or another function.
+Only the 1 through 0 buttons are used, (0 is for memory 10). If using a 4x4 keypad, the “A,
+B, C, D #, *” keys could be used for any number of functions. Likewise on the 3x4 keypad, the “#, *” buttons
+can be programmed for memories 11 and 12 memories or they could be programmed to invoke another function.
 Just follow the SWITCH/CASE statements in the KeyPad_use() subroutine. I
 programmed the “C” key to put the keyer into COMMAND MODE. To exit that mode,
 push the COMMAND button or send an “X” on the key. The COMMAND_MODE()
