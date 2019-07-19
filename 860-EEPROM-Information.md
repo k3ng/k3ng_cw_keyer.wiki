@@ -11,7 +11,7 @@ Every time the user makes a change to one of these parameters, the software sets
 
 EEPROM has a 'lifetime' that is specified in the number of EEPROM writes. So each write to EEPROM consumes a little of the EEPROM life. In the K3NG keyer these EEPROM writes are managed to try and prevent the 'wearing out' of the EEPROM. So EEPROM writes will not occur any more frequently than the time specified by the variable **eeprom_write_time_ms** which is set to a default value of 30,000 milliseconds (30 seconds) in the header file _keyer_settings.h_
 
-EEPROM writes are also relatively slow (up to 3.3ms) and can impede the execution of other functions that need to be done by the code. Commencing with version 2019.05.17.01 the writes of the configuration data to EEPROM are done asynchronously, just one byte at a time, each time the code cycles around the main loop. This spreads out the time taken to complete the refresh the EEPROM so as to have a minimal impact on the execution of other code modules.
+EEPROM writes are also relatively slow (up to 3.3ms) and can impede the execution of other functions that need to be done by the code. Commencing with version 2019.05.17.01 the writes of the configuration data to EEPROM are done asynchronously, just one byte at a time, each time the code cycles around the main loop. This spreads out the time taken to complete the refresh of the EEPROM so as to have a minimal impact on the execution of other code modules.
 
 In version 2019.05.17.02 of the K3NG keyer code the parameters that are saved to EEPROM are –
 
