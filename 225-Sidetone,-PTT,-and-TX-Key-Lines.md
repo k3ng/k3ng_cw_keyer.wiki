@@ -2,7 +2,7 @@
 
 The sidetone line normally outputs square wave sidetone for driving a speaker.  Sidetone can be disabled on transmit using the command mode O command, the \O command line interface (CLI) command, or CTRL-O on a PS2/USB keyboard.  This function is for transmitters that generate their own sidetone.
 
-The sidetone frequency can be adjusted using the F command in command mode or the \F CLI command.
+The sidetone frequency can be adjusted using the F command in command mode or the \F CLI command, or the F memory macro command.
 
 If you wish to have a logic high / low level to key an external sidetone oscillator rather than a square wave output, uncomment this line in your features file:
 
@@ -55,7 +55,7 @@ The active and inactive states of the PTT lines can be changed in your settings 
     #define ptt_line_active_state HIGH
     #define ptt_line_inactive_state LOW
 
-Starting in version 2018.03.11.01, PTT lead and tail times are stored in EEPROM and can be changed at runtime using extended commands.  (Extended commands are available if OPTION_EXCLUDE_MILL_MODE is not defined.  These commands are not available with the NanoKeyer, or Nano or Uno based keyers).
+Starting in version 2018.03.11.01, PTT lead and tail times are stored in EEPROM and can be changed at runtime using extended commands.  (Extended commands are available if OPTION_EXCLUDE_MILL_MODE is not defined.  These extended commands are not available with the NanoKeyer, or Nano or Uno based keyers).
 
     \:pl <tx_number> <time_in_mS> - set PTT lead time
     \:pt <tx_number> <time_in_mS> - set PTT tail time
@@ -107,7 +107,7 @@ This keyer supports multiple transmitters that can be selected using the \x CLI 
     #define ptt_tx_5 0
     #define ptt_tx_6 0
 
-Setting a line to zero disables it.  At the very least you need one TX Key line defined.  Obviously, with the Arduino Uno, pins are at a premium and each features uses pins.  Larger Arduino platforms like the Mega offer more pins and more compiled-in functionality due to the larger memory space.
+Setting a line to zero disables it.  At the very least you need one TX Key line defined.  Obviously, with the Arduino Uno, pins are at a premium and each feature uses pins.  Larger Arduino platforms like the Mega offer more pins and more compiled-in functionality due to the larger memory space.
 
 The active and inactive states of the TX lines can be changed in your settings file with these lines:
 
