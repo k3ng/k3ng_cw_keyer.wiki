@@ -27,7 +27,7 @@ Note that the Adafruit I2C displays use pins A4 and A5 by default for interfacin
 
 No pin setup is required when using FEATURE_LCD1602_N07DH
 
-_Third_, If you are using a display that does not used the default 16 columns and 2 rows, adjust these two lines in the keyer_settings.h file.
+_Third_, If you are using a display that does not use the default 16 columns and 2 rows, adjust the settings on these two lines in the keyer_settings.h file.
 
     #define LCD_COLUMNS 16
     #define LCD_ROWS 4
