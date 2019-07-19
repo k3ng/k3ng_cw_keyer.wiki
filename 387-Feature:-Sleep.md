@@ -1,6 +1,6 @@
 ### Sleep Mode
 
-Sleep mode will put the unit to sleep after a certain amount of inactivity, in order to preserve battery power.  To enable the feature, uncomment this line:
+Sleep mode will put the unit into a sleep state after a certain period of inactivity. This is done in order to preserve battery power.  To enable the feature, uncomment this line:
 
     #define FEATURE_SLEEP
 
