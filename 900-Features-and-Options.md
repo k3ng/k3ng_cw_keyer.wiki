@@ -47,7 +47,7 @@ This document is in process. Feel free to help by copying appropriate contents a
 |FEATURE_4x4_KEYPAD | using an external 4x4 keypad to play memories, keypad keys are custom programmable
 |FEATURE_3x4_KEYPAD | using an external 3x4 keypad to play memories, keypad keys are custom programmable
 |FEATURE_SEQUENCER | enables the sequencer feature
-|FEATURE_COMMAND_LINE_INTERFACE_ON_SECONDARY_PORT](https://github.com/k3ng/k3ng_cw_keyer/wiki/Feature:-Command-Line-Interface) | Activate the Command Line interface on the secondary serial port
+|[FEATURE_COMMAND_LINE_INTERFACE_ON_SECONDARY_PORT](https://github.com/k3ng/k3ng_cw_keyer/wiki/Feature:-Command-Line-Interface) | Activate the Command Line interface on the secondary serial port
 
 
 | Options | Notes |
