@@ -1,4 +1,6 @@
-There are several features that can be turned on and options that can be used to enhance your k3ng keyer. Below are the lines. To enable, they must be uncommented by removing the // at the beginning of the line.
+There are several features that can be enabled and options chosen that can be used to enhance your K3NG keyer. Below are the possible features and options that can be selected. To enable either a feature or an option, they must be uncommented. This is done by removing the // at the beginning of the line.
+
+Generally FEATURES add more bytes to the compiled binary (the code size becomes larger), OPTIONS change code behaviour
 
 This document is in process. Feel free to help by copying appropriate contents at [the blog](http://blog.radioartisan.com/arduino-cw-keyer/) into a new page and link the appropriate feature to it.
 
