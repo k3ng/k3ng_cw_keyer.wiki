@@ -2,8 +2,6 @@
 
 840 Mill Mode - Needs to be completed
 
-900 Features and Options - Needs to be updated and enhanced
-
 Update Hardware Profiles Documentation for recently added profiles
 
 * HARDWARE_MORTTY
