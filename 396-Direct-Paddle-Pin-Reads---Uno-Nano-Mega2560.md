@@ -6,9 +6,9 @@ In all cases it is assumed that the pins that the paddles connect to are those l
 Calls to the function paddle_pin_read() occur in 90 places in the main sketch _k3ng_keyer.ino_. Calls to this function are executed repeatedly in the main _loop()_.
 
 The use of the option is only done inside the function paddle_pin_read() since it was felt that the most benefit was to be gained by making that function more efficient.
-By default the paddle pins are read using _digitalRead(pin_to_read)_. The issue is that _digital read()_ takes more than 100 instructions to complete. With older versions of the IDE this was around 170 instructions but efforts to make this more efficient have led to IDEs with version 1.8 resulting in around 100 instructions.
+By default the paddle pins are read using _digitalRead(pin_to_read)_. The issue is that _digital read()_ takes more than 100 instructions to complete. With older versions of the IDE this was around 170 instructions but efforts to make this more efficient have led to later versions of the IDE from 1.8 onwards resulting in around 100 instructions.
 
-However all that we need to know is if the pin is high or low. This is most effectively done by looking directly at the registers that are connected to the pins.
+However all that we need to know is if the pin is high or low. This is most effectively done by directly examining the registers that are connected to the pins.
 Using this technique results in code that is only a few instructions long.
 The code to do the direct read of the registers uses a macro _bitRead(port. bit)_. In the code the actual port and bit that is in use is hard coded depending on the processor type.
 
