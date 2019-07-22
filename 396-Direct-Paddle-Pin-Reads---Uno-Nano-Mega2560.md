@@ -9,5 +9,5 @@ However all that we want to know is if the pin is high or low. This is most effe
 This results in code that is only a few instructions long.
 The code to do the direct read of the registers uses a macro _bitRead(port. bit)_. In the code the actual port and bit that is in use is hard coded depending on the processor type.
 If the option is not enabled then the code defaults to the former method of using _digitalRead(pin_to_read)_.
-The benefit of this is smaller code that is faster executing. With all the other functions that are being called in the main _loop()_ it is impossible to quantify what the performance improvement really is, but the resultant code size is smaller by some 330 bytes and that is real. The reduced code size might permit the inclusion of a feature that might not otherwise fit into a Uno or Nano with their restricted memory sizes.
+The benefit of this is smaller code that is faster executing. With all the other functions that are being called in the main _loop()_ it is impossible to quantify what the performance improvement really is, but the resultant code size is smaller by some 340 bytes and that is real. The reduced code size might permit the inclusion of a feature that might not otherwise fit into a Uno or Nano with their restricted memory sizes.
  
