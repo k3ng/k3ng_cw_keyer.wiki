@@ -1,0 +1,13 @@
+This option can be enabled to expedite the time taken to read the paddle pins.
+The option works on implementations using a Uno, Nano or ATMEGA2560.
+In all cases it is assumed that the pins that the paddles connect to are those listed in the default keyer_pin_settings.h file. Connecting the paddles to other pins will not work since the code specifically assumes that the default pins are in use.
+
+Calls to the function paddle_pin_read() occur in 90 places in the main sketch _k3ng_keyer.ino_. Calls to this function are executed repeatedly in the main _loop()_.
+The use of the option is only done inside the function paddle_pin_read() since it was felt that the most benefit was to be gained by making that function more efficient.
+By default the paddle pins are read using _digitalRead(pin_to_read)_. The issue is that digital read() takes more than 100 instructions to complete. With older versions of the IDE this was around 170 instructions but efforts to make this more efficient have led to IDEs with version 1.8 resulting in around 100 instructions.
+However all that we want to know is if the pin is high or low. This is most effectively done by looking directly at the registers that are connected to the pins.
+This results in code that is only a few instructions long.
+The code to do the direct read of the registers uses a macro _bitRead(port. bit)_. In the code the actual port and bit that is in use is hard coded depending on the processor type.
+If the option is not enabled then the code defaults to the former method of using _digitalRead(pin_to_read)_.
+The benefit of this is smaller code that is faster executing. With all the other functions that are being called in the main _loop()_ it is impossible to quantify what the performance improvement really is, but the resultant code size is smaller by some 330 bytes and that is real. The reduced code size might permit the inclusion of a feature that might not otherwise fit into a Uno or Nano with their restricted memory sizes.
+ 
