@@ -30,7 +30,7 @@ timing: lists in the terminal window the lead and tail times on the PTT lines.
 
             This shown for each of the six possible transmitter outputs
 
-The commands that interact on the SD card are-
+The commands that interact with the SD card are-
 
 SAVEEEPROM: saves the contents of EEPROM to a file on the SD card
 
