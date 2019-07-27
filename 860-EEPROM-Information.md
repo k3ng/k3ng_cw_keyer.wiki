@@ -97,7 +97,7 @@ In version 2019.05.17.02 of the K3NG keyer code the parameters that are saved to
 
 **int sidetone_volume;** - the sidetone volume, this was planned for a future release, using DDS techniques to generate a sinusoidal sidetone - requires FEATURE_SINEWAVE_SIDETONE
 
-### Memory usage of the onboard EEPROM
+### Storage of memories in the onboard EEPROM
 
 The K3NG keyer reserves the first 113 bytes of EEPROM for the saving of the keyer parameters listed above. The balance of the available EEPROM is divided up evenly amongst the number of memories specified. The number of memories is set by the variable **number_of_memories** and this is done in the header file _keyer_settings.h_.
 
@@ -112,7 +112,7 @@ If new features are added to the software that require new keyer parameters to b
 
 Should such a structural change be required the EEPROM will need to be reset. When an EEPROM reset occurs the default values for the various stored parameters are written to the EEPROM. Most of the default values are specified in the header file _keyer_settings.h_. This EEPROM reset could affect stored memories too, since the start and end address of the specified memories might have also been changed. An EEPROM reset might corrupt any previously stored memories and these memories might need to be stored again.
 
-The user can also initiate a reset of the EEPROM and that will load the EEPROM with the default parameter values.
+The user can also initiate a reset of the EEPROM and that will load the EEPROM with the default parameter values. Since this type of reset is user initiated and not triggered by a change in the parameter storage, it is unlikely that any stored memories will be corrupted. Only user modified parameter values will be overwritten by the default values.
 
 A user initiated EEPROM reset is performed by holding both paddles together either when powering up the keyer or when resetting the processor board.
 
