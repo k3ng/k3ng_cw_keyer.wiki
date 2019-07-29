@@ -95,7 +95,7 @@ In version 2019.05.17.02 of the K3NG keyer code the parameters that are saved to
 
 **ptt_inactive_to_sequencer_inactive_time[5];** - time settings related to the sequencer - requires FEATURE_SEQUENCER
 
-**int sidetone_volume;** - the sidetone volume, this was planned for a future release, using DDS techniques to generate a sinusoidal sidetone - requires FEATURE_SINEWAVE_SIDETONE
+**sidetone_volume;** - the sidetone volume, this was planned for a future release, using DDS techniques to generate a sinusoidal sidetone - requires FEATURE_SINEWAVE_SIDETONE
 
 ### Storage of memories in the onboard EEPROM
 
