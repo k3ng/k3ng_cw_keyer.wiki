@@ -34,7 +34,7 @@ Command Mode (press button0 to enter command mode and press again to exit)
 * X  Exit command mode (you can also press the command button (button0) to exit)
 * Y#### Change memory repeat delay to #### mS
 * Z  Autospace On/Off
-* #  Play a memory without transmitting
+* '#'  Play a memory without transmitting
 * ?  Status
 *  1. Speed in WPM
 *  2. Keyer Mode (A = Iambic A, B = Iambic B, G = Bug, S = Single Paddle, U = Ultimatic)
