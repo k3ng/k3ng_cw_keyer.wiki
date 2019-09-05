@@ -8,29 +8,42 @@ To _exit_ command mode, send X in CW using the paddles or just press the command
 
 ## Available Commands
 
-* A - Switch to Iambic A mode
-* B - Switch to Iambic B mode
-* D - Switch to Ultimatic mode
-* E - Announce the speed in WPM
-* F - Adjust sidetone frequency
-* G - Switch to bug mode
-* I - TX enable / disable
-* J - Dah to dit ratio adjust
-* N - Toggle paddle reverse
-* O - Toggle sidetone on / off
-* P# - Program a memory (See options section below)
-* S - Alphabet Send Practice
-* T - Tune mode
-* U - Receive / Send Echo Practice
-* V - Toggle potentiometer active / inactive
-* W - Change speed
-* X - Exit command mode (you can also press the command button (button0) to exit)
-* Z - Autospace On/Off
-* \# - Play a memory without transmitting
+Command Mode (press button0 to enter command mode and press again to exit)
+* A  Switch to Iambic A mode
+* B  Switch to Iambic B mode
+* C  Switch to Single Paddle Mode
+* D  Switch to Ultimatic mode
+* E  Announce speed
+* F  Adjust sidetone frequency
+* G  Switch to bug mode
+* H  Set weighting and dah to dit ratio to defaults
+* I  TX enable / disable
+* J  Dah to dit ratio adjust
+* K  Toggle Dit and Dah Buffers on and off (Ultimatic Mode)
+* L  Adjust weighting
+* M  Change command mode speed
+* N  Toggle paddle reverse
+* O  Toggle sidetone on / off
+* P#(#) Program a memory
+* R####  Set serial number to ####
+* S  Alphabet code practice (FEATURE_ALPHABET_SEND_PRACTICE)
+* T  Tune mode
+* U  Receive / Send Echo Practice
+* V  Toggle potentiometer active / inactive
+* W  Change speed
+* X  Exit command mode (you can also press the command button (button0) to exit)
+* Y#### Change memory repeat delay to #### mS
+* Z  Autospace On/Off
+* #  Play a memory without transmitting
+* ?  Status
+*  1. Speed in WPM
+*  2. Keyer Mode (A = Iambic A, B = Iambic B, G = Bug, S = Single Paddle, U = Ultimatic)
+*  3. Weighting
+*  4. Dah to Dit Ratio
 
 ## Options for P Command
 
-The behavior of the P command (program memory) can be changed with the following compile time options. None of these settings will affect memory programming when using the command line interface (CLI).
+The behaviour of the P command (program memory) can be changed with the following compile time options. None of these settings will affect memory programming when using the Command Line Interface (CLI).
 
 Remove all the trailing spaces from memories programmed in command mode with this option:
 
