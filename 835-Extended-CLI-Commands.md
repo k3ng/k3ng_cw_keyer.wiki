@@ -22,13 +22,9 @@ pa <transmitter> <mS>   - Set the Active time for the sequencer
 pi <transmitter> <mS>   - Set the Inactive time for the sequencer
 
 
-eepromdump: lists in the terminal window a dump of the contents of EEPROM.
+eepromdump: lists in the terminal window a dump of the contents of EEPROM. This is useful for troubleshooting
 
-            This is useful for troubleshooting
-
-timing: lists in the terminal window the lead and tail times on the PTT lines.
-
-            This shown for each of the six possible transmitter outputs
+timing: lists in the terminal window the lead and tail times on the PTT lines. This is shown for each of the six possible transmitter outputs
 
 The commands that interact with the SD card are-
 
