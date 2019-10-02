@@ -21,19 +21,19 @@ pa [transmitter] [mS]   - Set the Active time for the sequencer
 
 pi [transmitter] [mS]   - Set the Inactive time for the sequencer
 
-timing   - Lists the lead and tail times on the PTT lines for each of the six possible transmitter outputs
+timing   - Lists, in the terminal window, the lead and tail times on the PTT lines for each of the six possible transmitter outputs
 
 **The commands that interact with the SD card are-**
 
-SAVEEEPROM: saves the contents of EEPROM to a file on the SD card
+SAVEEEPROM [filename]  - saves the contents of EEPROM to a file on the SD card
 
-LOADEEPROM: loads the contents of a file on the SD card to EEPROM
+LOADEEPROM [filename]  - loads the contents of a file on the SD card to EEPROM
 
-PRINTLOG:   prints the contents of the file keyer.log that is on the SD card
+PRINTLOG      -   prints the contents of the file keyer.log that is on the SD card
 
-CLEARLOG:   clears the contents of the file keyer.log that is on the SD card
+CLEARLOG      -   clears the contents of the file keyer.log that is on the SD card
 
-LS:         list the files that are on the SD card
+LS          list the files that are on the SD card
 
-CAT:        print a file that is on the SD card   
+CAT         print a file that is on the SD card   
 
