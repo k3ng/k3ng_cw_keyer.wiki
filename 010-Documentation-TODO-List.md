@@ -1,10 +1,5 @@
-835 Extended CLI Commands - Needs to be completed
-
-840 Mill Mode - Needs to be completed
-
 Update for recently added features and options:
 
-* FEATURE_SD_CARD_SUPPORT
 * FEATURE_LCD_8BIT
 * OPTION_DIRECT_PADDLE_PIN_READS_*
 * OPTION_ENABLE_SERIAL_PORT_CHECKING_WHILE_SENDING_CW_MAY_CAUSE_PROBLEMS
@@ -26,4 +21,8 @@ Update Hardware Profiles Documentation for recently added profiles:
 * HARDWARE_YCCC_SO2R_MINI
 * HARDWARE_GENERIC_STM32F103C (side reference: https://www.techshopbd.com/uploads/product_document/STM32bluepillarduinoguide(1).pdf )
 
+Additional information?
 
+* 835 Extended CLI Commands
+
+* 840 Mill Mode
