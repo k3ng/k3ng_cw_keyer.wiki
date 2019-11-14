@@ -70,6 +70,8 @@ The K3NG Keyer has been feature in the following videos.
 * [CW keyer OZ1JHM Hjalmar Skovholm Hansen](https://youtu.be/XHd9UAVJOLY)
 * [K3NG Keyer on ATmega328 #1](https://youtu.be/D_-1-UKfcJA)
 
+Googling and searching YouTube you will undoubtedly find other videos from users who have built their own implementations of this keyer.  We highly recommend you see what others have done.
+
 ## Building
 Check the following pages for information on constructing your own keyer.
 * [Schematics](https://github.com/k3ng/k3ng_cw_keyer/wiki/210-Build:-Schematic)
