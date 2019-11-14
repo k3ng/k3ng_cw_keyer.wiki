@@ -25,6 +25,8 @@ Update Hardware Profiles Documentation for recently added profiles:
 
 Additional information?
 
-* 835 Extended CLI Commands
+* 835 Extended CLI Commands - May be OK and up to date
 
-* 840 Mill Mode
+* 840 Mill Mode - need to outline operation
+
+* 910 Acknowledgements - This is badly in need of updating.  Need to go through the code update comments and mine out the names and callsigns of contributors and place on this page.  Also need to mine out contributors to this wiki and people who have provided support in the radioartisan Groups.io group.
