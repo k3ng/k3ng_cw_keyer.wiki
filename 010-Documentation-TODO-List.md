@@ -1,3 +1,5 @@
+If you would like to contribute to this project, but can't or don't want to write code, there are plenty of opportunities to contribute by writing or updating documentation here in this wiki.  This task is just as important as is writing coding and quality contributions to the wiki are much appreciated.  Here is what is currently on the documentation TODO list:
+
 Update for recently added features and options:
 
 * FEATURE_LCD_8BIT
