@@ -9,10 +9,10 @@ The custom text string is defined in _keyer_settings.h_
 
 **#define custom_startup_field "AB1XYZ Bob"**
 
-AB1XYZ Bob, is just an example of a callsign and name to display. You can change the text enclosed in double quotations to anything you want, taking care to ensure that the length of that text is no more than the number of columns on the display.
+AB1XYZ Bob, is just an example of a callsign and name to display. You can change the text enclosed in double quotations to anything you want. Take care to ensure that the length of that custom text string (excluding the double quotation characters) is no more than the number of columns on the display.
 
-The code checks if the number of rows specified for the display is just two lines. If so, then saying 'hi' on the second line takes precedence and we do not display the custom text string. However, if we are not saying 'hi' (you need to enable the option #define OPTION_DO_NOT_SAY_HI in _keyer_features_and_options.h_) then we can display the custom text string on the second line of a two line display.
+The code checks if the number of rows specified for the display is just two lines. If so, then saying 'hi' on the second line takes precedence and we do not display the custom text string. However, if we are not saying 'hi' (for this you need to enable the option #define OPTION_DO_NOT_SAY_HI in _keyer_features_and_options.h_) then we can display the custom text string on the second line of a two line display.
 
-If the display is specified to have three lines then the custom line of text is displayed on the third line (we can still say 'hi' on the second line) and if we have four or more lines then the the code version is displayed on the fourth line for information.
+If the display is specified to have three lines then the custom line of text is displayed on the third line (we can still say 'hi' on the second line) and if we have four or more lines then for information the the code version is displayed on the fourth line.
 
 No checking of the custom text string length is performed. So it is the responsibility of the end user to take care that the string length does not exceed the number of columns on the display.
