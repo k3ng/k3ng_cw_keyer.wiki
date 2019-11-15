@@ -2,7 +2,10 @@
 
 This option can be enabled to permit the user to specify a custom line of text that is displayed on the screen as the keyer starts up.
 
-The custom string is defined in _keyer_settings.h_ It is set in the line **#define custom_startup_field "AB1XYZ Bob"**. AB1XYZ Bob, is just an example of callsign and name and you can change the text enclosed in double quotations to anything you want, taking care to ensure that the length of that text is no more than the number of columns on the display.
+The custom string is defined in _keyer_settings.h_
+It is set in the line
+**#define custom_startup_field "AB1XYZ Bob"**
+AB1XYZ Bob, is just an example of callsign and name and you can change the text enclosed in double quotations to anything you want, taking care to ensure that the length of that text is no more than the number of columns on the display.
 
 The option OPTION_PERSONALIZED_STARTUP_SCREEN is in _keyer_features_and_options.h_ and needs to be enabled
 
