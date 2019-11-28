@@ -27,6 +27,6 @@ The pins that these correct/incorrect answer LEDs are connected to is specified 
 
 #endif                                                 // FEATURE_ALPHABET_SEND_PRACTICE
 
-If the definition is for pin 0 then the code will ignore them and not attempt to set them on or off.
+If the definition is for pin 0 then the code will ignore them and not attempt to turn them on or off.
 
 These correct/incorrect answer LEDs are not activated when using this practice mode from the CLI. (Perhaps a code update is required).
