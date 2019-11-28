@@ -20,8 +20,11 @@ Additionally, it is possible to install two LEDs, one for for 'correct answer' a
 The pins that these correct/incorrect answer LEDs are connected to is specified in _keyer_pin_settings.h_ and they are listed in -
 
 #ifdef FEATURE_ALPHABET_SEND_PRACTICE
+
   #define correct_answer_led               0
+
   #define wrong_answer_led                 0
+
 #endif                                                 // FEATURE_ALPHABET_SEND_PRACTICE
 
 If the definition is for pin 0 then the code will ignore them and not attempt to set them on or off.
