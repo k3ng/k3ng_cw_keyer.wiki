@@ -106,7 +106,7 @@ The default language for the Wordworth practice is English, however multi-langua
 
 In Receive / Transmit Echo Practice, the keyer will send you text and you need to send it back correctly.  If you send correctly, the keyer will beep and send the next text.  If you make a mistake, the keyer will emit a boop and resend the text to you.
 
-The Progressive mode will start with one character and each time you send a correct response it will add another character to the string until you reach five characters - and then the cycle recommences with one character
+The Progressive mode will start with one character and each time you send a correct response it will add another character to the string until you reach five characters - and then the cycle begins again with one character
 
 # Command Mode Training
 
