@@ -116,7 +116,9 @@ Command: S
 
 Compilation: #define FEATURE_ALPHABET_SEND_PRACTICE
 
-Upon entering Alphabet Send Practice mode you will hear a beep.  You should then send the alphabet (A, B, C...).  The keyer will send a beep for each correct letter, and a boop for each time you make a mistake.  Press the command mode to exit this mode.
+Upon entering Alphabet Send Practice mode you will hear a beep.  You should then send the alphabet (A, B, C...through to X, Y, Z). There are no numbers or punctuation characters expected. Upon reaching Z then the loop starts again with A.
+
+The keyer will send a beep for each correct letter, and a boop for each time you make a mistake.  Press the command mode to exit this mode.
 
 ## Send / Receive Echo Practice - Progressive Five Character Groups
 
