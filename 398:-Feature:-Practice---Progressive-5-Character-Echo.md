@@ -18,6 +18,7 @@ The feature is FEATURE_COMMAND_MODE_PROGRESSIVE_5_CHAR_ECHO_PRACTICE and it need
 Additionally, it is possible to install two LEDs, one for for 'correct answer' and one for 'wrong answer'. These LEDs will illuminate according to correct or incorrect responses from the user. Since they require an Arduino pin each, installing these LEDs is probably only feasible on a keyer implemented on the ATMEGA2560 board which has numerous free and available pins.
 
 The pins that these correct/incorrect answer LEDs are connected to is specified in _keyer_pin_settings.h_ and they are listed in -
+
 #ifdef FEATURE_ALPHABET_SEND_PRACTICE
   #define correct_answer_led               0
   #define wrong_answer_led                 0
