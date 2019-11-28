@@ -33,8 +33,6 @@ Receive Practice sends code without any interruption.  The Keyboard Interactive 
 
 ## Receive and Keyboard Interactive Receive Practice
 
-
-
     Menu
 
     I - International Callsigns
@@ -81,7 +79,6 @@ The Wordsworth method was created by George Allison, K1IG, and was described in 
 
     WPM:27 Wordspace:8 Effective WPM:17 Repetition:3
 
-
 The default language for the Wordworth practice is English, however multi-language support is in progress.  There is are Czech and Norwegian translations and at the time of this writing a German translation is in progress.  To enable a translation, uncomment one of these lines in your features file:
 
     #define OPTION_WORDSWORTH_CZECH
@@ -107,10 +104,9 @@ The default language for the Wordworth practice is English, however multi-langua
 
     X - Exit
 
+In Receive / Transmit Echo Practice, the keyer will send you text and you need to send it back correctly.  If you send correctly, the keyer will beep and send the next text.  If you make a mistake, the keyer will emit a boop and resend the text to you.
 
-In Receive / Transmit Echo Practice, the keyer will send you text and you need to send it back correctly.  If you send correctly, the keyer will beep and send the next text.  If you make a mistake, the keyer will give a boop and resend the text to you.
-
-The Progressive mode will start with one character and each time you send a correct response it will add another character to the string until you reach five characters.
+The Progressive mode will start with one character and each time you send a correct response it will add another character to the string until you reach five characters - and then the cycle recommences with one character
 
 # Command Mode Training
 
@@ -129,3 +125,21 @@ Command: U
 Compilation: #define FEATURE_COMMAND_MODE_PROGRESSIVE_5_CHAR_ECHO_PRACTICE
 
 Upon entering this mode the keyer will send ECHO in CW.  The Progressive mode will start with one character and each time you send a correct response it will add another character to the string until you reach five characters.  If you make a mistake, the keyer will repeat the current CW string.  Press the command mode to exit this mode.
+
+If there is an error with any of the characters echoed then the keyer will send them again and the user can try again.
+
+Only alphabetic characters are used and there are no numbers or punctuation characters.
+
+Additionally, it is possible to install two LEDs, one for for 'correct answer' and one for 'wrong answer'. These LEDs will illuminate according to correct or incorrect responses from the user. Since they require an Arduino pin each, installing these LEDs is probably only feasible on a keyer implemented on the ATMEGA2560 board which has numerous free and available pins.
+
+The pins that these correct/incorrect answer LEDs are connected to is specified in _keyer_pin_settings.h_ and they are listed in -
+
+#ifdef FEATURE_ALPHABET_SEND_PRACTICE
+
+  #define correct_answer_led               0
+
+  #define wrong_answer_led                 0
+
+#endif                                                 // FEATURE_ALPHABET_SEND_PRACTICE
+
+If the definition is for pin 0 then the code will ignore them and not attempt to turn them on or off.
