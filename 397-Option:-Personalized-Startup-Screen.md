@@ -4,7 +4,7 @@ This option can be enabled to permit the user to specify a custom line of text t
 
 Firstly, to use this option your keyer implementation requires a display.
 
-The option, OPTION_PERSONALIZED_STARTUP_SCREEN is in the file _keyer_features_and_options.h_ and needs to be enabled by uncommenting that line.
+The option, `OPTION_PERSONALIZED_STARTUP_SCREEN` is in the file _keyer_features_and_options.h_ and needs to be enabled by uncommenting that line.
 
 The custom text string is defined in _keyer_settings.h_ in the line -
 
