@@ -10,7 +10,7 @@ The custom text string is defined in _keyer_settings.h_ in the line -
 
 `#define custom_startup_field "AB1XYZ Bob"`
 
-`AB1XYZ Bob`, is simply an example of a callsign and name to display. You can change the text enclosed in double quotations to anything you want. Take care to ensure that the length of that custom text string (excluding the double quotation characters) is no more than the number of columns on the display.
+`AB1XYZ Bob`, is simply an example of a callsign and name to display. You can change the text enclosed in double quotations to anything you want. Take care to ensure that the length of that custom text string (excluding the double quotation characters) is not more than the number of columns on the display.
 
 Depending on the number of rows that the display has, the custom text string will be displayed, centre aligned, on the second or third line. The number of rows on the display is set with the parameter `LCD_ROW`S in the file _keyer_settings.h_
 
