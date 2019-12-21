@@ -40,6 +40,5 @@ The Arduino Due has an 84 Mhz clock, so the sampling frequency will be different
 
 To interface the audio with the Arduino, consult [Hjalmar’s project page](http://www.skovholm.com/cwdecoder) for the circuit.  It’s very simple.  A 10k ohm resistor goes from +5V to the analog pin, and a 10k ohm resistor is placed from the analog pin to ground.  This biases the analog pin at +2.5 volts.  The audio is coupled to the analog pin via a 0.1 uF capacitor.
 
-As far as tuning in signals, I have found that the DSP decoders better when receiver filters are wide.  It’s counterintuitive, but narrow CW filters seem to make the DSP decoding not perform as well.  Also, the optimal audio level appears to be just slightly above the threshold where tone detection occurs.  An LED using the cw_decoder_indicator output pin is very helpful in determining this point.
+As far as tuning in signals, we have found that the DSP decodes better when receiver filters are wide.  It’s counterintuitive, but narrow CW filters seem to make the DSP decoding not perform as well.  Also, the optimal audio level appears to be just slightly above the threshold where tone detection occurs.  An LED using the cw_decoder_indicator output pin is very helpful in determining this point.
 
-The CW decoder is still a bit experimental and it is planned to improve the decoding algorithm.
