@@ -71,7 +71,7 @@ PS2 / USB Special Key Assignments:
 * CTRL-H – Hellschreiber Mode (requires FEATURE_HELL)
 * CTRL-I – TX Line Disable/Enable
 * CTRL-M – Set Farnsworth Speed (requires FEATURE_FARNSWORTH)
-* CTRL-N – Paddle Revers
+* CTRL-N – Paddle Reverse
 * CTRL-O – Sidetone On/Off
 * CTRL-S - CMOS Superkeyer Timing On/Off
 * CTRL-T – Tune
@@ -87,7 +87,7 @@ USB Keyboard Only
 * Keypad /  – Dit Paddle
 * Keypad * – Dah Paddle
 
-Keypad ENTER – Tune / Straightkey
+Keypad ENTER – Tune / Straight-key
 
 Myself and others have experienced issues using just the Arduino USB client port +5V to power the Arduino and PS2 keyboard, with operation being erratic or the keyboard just not functioning at all.  This is due to computer USB ports not being able to supply enough current. The solution is simple: power the Arduino board directly using the power connector.
 
