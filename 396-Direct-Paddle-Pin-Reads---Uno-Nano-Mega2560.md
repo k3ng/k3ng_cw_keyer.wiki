@@ -5,11 +5,11 @@ In all cases it is assumed that the pins that the paddles connect to are those l
 
 Two different options are available and the relevant one should be enabled depending on the hist board that is in use -
 
-On a Uno or Nano uncomment '#define OPTION_DIRECT_PADDLE_PIN_READS_UNO'
+On a Uno or Nano uncomment "#define OPTION_DIRECT_PADDLE_PIN_READS_UNO"
 
-On an ATMega2560 uncomment '#define OPTION_DIRECT_PADDLE_PIN_READS_MEGA'
+On an ATMega2560 uncomment "#define OPTION_DIRECT_PADDLE_PIN_READS_MEGA"
 
-The use of the direct register read option is only done inside the function _paddle_pin_read()_ since largest benefit was to be gained by making that often called function more efficient. The function the function _paddle_pin_read()_ is called each time the program cycles around in the main loop.
+The use of the direct register read option is only done inside the function _paddle_pin_read()_ since the largest benefit was to be gained by making that often called function more efficient. The function the function _paddle_pin_read()_ is called each time the program cycles around in the main loop.
 By default the paddle pins are read using _digitalRead(pin_to_read)_ which takes more than 100 instructions to complete.
 
 Sensing the state of the paddles is most efficiently done by directly examining the port registers that are connected to the pins. Using this technique results in code that is only a few instructions long. The code to do the direct read of the registers uses a macro _bitRead(port. bit)_. In the K3NG keyer code the actual port and bit that is in use is hard coded into these macro calls depending on the processor type.
