@@ -4,6 +4,7 @@ The option works on implementations using a Uno, Nano or ATMEGA2560.
 In all cases it is assumed that the pins that the paddles connect to are those listed in the default keyer_pin_settings.h file. Connecting the paddles to other pins will not work since the code specifically assumes that the default pins are in use.
 
 Two different options are available and the relevant one should be enabled depending on the hist board that is in use -
+
 On a Uno or Nano uncomment '#define OPTION_DIRECT_PADDLE_PIN_READS_UNO'
 
 On an ATMega2560 uncomment '#define OPTION_DIRECT_PADDLE_PIN_READS_MEGA'
