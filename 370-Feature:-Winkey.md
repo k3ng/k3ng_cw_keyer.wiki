@@ -54,31 +54,21 @@ The emulation functionality translates the K1EL Winkey interface protocol to nat
 
 SO2R operation has been run successfully with the N1MM contest program.
 
-I have found to have this emulation work reliably with programs other than N1MM, you should disable the Arduino Automatic Software Reset as described [here](http://playground.arduino.cc/Main/DisablingAutoResetOnSerialConnection).  This is done by cutting the PC board trace labeled RESET-EN on the Arduino Uno board, or an alternate solution is to install a capacitor on the reset line.  I have found when some programs connect to the COM port, errant bytes are interpreted or received by the Arduino which trips up the protocol conversation and the program and keyer will not connect.  In this configuration the keyer will not reset when a program connects to the COM port and it will be “ready to talk” immediately when the program begins sending bytes.
+To have this emulation work reliably with logging and contest programs you should disable the Arduino Automatic Software Reset as described [here](http://playground.arduino.cc/Main/DisablingAutoResetOnSerialConnection).  This is done by cutting the PC board trace labeled RESET-EN on the Arduino Uno board, or an alternate solution is to install a capacitor on the reset line.  I have found when some programs connect to the COM port, errant bytes are interpreted or received by the Arduino which trips up the protocol conversation and the program and keyer will not connect.  In this configuration the keyer will not reset when a program connects to the COM port and it will be “ready to talk” immediately when the program begins sending bytes.
 
 If you do not disable Automatic Software Reset and experience issues, uncomment the following line:
 
     #define OPTION_WINKEY_DISCARD_BYTES_AT_STARTUP
 
-This option will discard the first three bytes that arrive on the USB port.  This hack works for my hardware, but your mileage may vary.  The number of bytes discarded at start up can be set here:
+This option will discard the first three bytes that arrive on the USB port.  This hack works for some logging and contest programs, but your mileage may vary.  The number of bytes discarded at start up can be set here:
 
     #define winkey_discard_bytes_startup 3
 
 A side effect of disabling Automatic Software Reset is that you will need to manually hit the reset button when uploading new software to the Arduino.  The button should be pressed as soon as you “Binary sketch size: xxxxx bytes” message in the Arduino program.
 
-If you attempt to use this emulation with other programs and have issues, please let me know and I’ll attempt to figure it out.  Serial port sniffer captures are very helpful in troubleshooting these issues.
-
 ### N1MM / N1MM+
 
-N1MM exhibits a minor bug in the Send CW (CTRL K) window.  If you hit the Tab key, N1MM sends a 0x09 byte to the keyer which is actually the PinConfig command.  The next keystroke that is sent will be interpreted as an argument for this command and will alter the pin configuration and sidetone operation.  If you accidentally hit the Tab key and the keyer stops keying the transmitter, or the sidetone is operational is toggled, re-initialize the Winkey interface in N1MM to restore the keyer back to proper operation.  However, never fear, there is a workaround in the code for this bug.  Uncomment this line:
-
-    #define OPTION_N1MM_WINKEY_TAB_BUG_WORKAROUND
-
-Note this option breaks SO2R functionality in N1MM, but if you’re only going to be using one rig it will work fine.  I offered to give the N1MM team details on the bug, however my offer was ignored.  But I digress.
-
-Unsolicited Commentary
-
-Despite any claims, the N1MM program is not open source.  If you request the source code it may be given to you and you can’t redistribute it or fork the code.  That’s called freeware and beg-for-the-source.  Not that there’s anything wrong with that, just don’t call it open source.  But I digress.  This keyer is compatible with both N1MM classic and N1MM Plus, despite my polite requests to be listed on the hardware compatibility page which have been ignored.  But I digress.  I seem to digress a lot, don’t I?
+This keyer works flawlessly with the N1MM / N1MM+ program.
 
 ### RUMlog / RUMped
 
