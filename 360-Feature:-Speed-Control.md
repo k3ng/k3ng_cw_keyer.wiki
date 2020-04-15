@@ -13,7 +13,7 @@ The CW sending speed can be adjusted several ways:
 
 Adjusting the speed pot will immediately change the CW speed during manual sending or memory playing, however its changes will not be written to non-volatile memory.  If the speed is changed using other methods (command mode, command line interface, memory macro, command button shortcut) that will override the pot setting until the pot is adjusted again.
 
-The potentiometer functionality is enabled by commenting out this line in keyer_features_and_options.h:
+The potentiometer functionality is enabled by uncommenting this line in keyer_features_and_options.h:
 
     #define FEATURE_POTENTIOMETER
 
@@ -21,7 +21,7 @@ The pin the potentiometer wiper is connected to is defined in this line in keyer
 
     #define potentiometer A0
 
-Only enable this functionality if you have a potentiometer connnected, otherwise stray voltage on the Arduino pin will cause erratic and unexpected speed changes.
+Only enable this functionality if you have a potentiometer connected, otherwise stray voltage on the Arduino pin will cause erratic and unexpected speed changes.
 
 You can enable or disable this feature in the command line using the \v command.
 
