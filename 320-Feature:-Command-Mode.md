@@ -35,7 +35,7 @@ Command Mode (press button0 to enter command mode and press again to exit)
 * Y#### Change memory repeat delay to #### mS
 * Z  Autospace On/Off
 * '#'  Play a memory without transmitting
-* -  Enable / disable PTT Line
+* '-'  Enable / disable PTT Line
 * ?  Status
 *  1. Speed in WPM
 *  2. Keyer Mode (A = Iambic A, B = Iambic B, G = Bug, S = Single Paddle, U = Ultimatic)
