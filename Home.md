@@ -1,4 +1,4 @@
-# Welcome to the k3ng_cw_keyer wiki!
+# Welcome to the K3Ng Arduino CW Keyer wiki!
 
 Look to the right for documentation and help topics ---->
 
@@ -9,7 +9,7 @@ _(Like most things in the open source world, this wiki is under construction / e
 
 ***
 
-The K3NG Keyer is an open source [Arduino](http://www.arduino.cc/) based CW (Morse Code) keyer with a lot of features and flexibility, rivaling commercial keyers which often cost significantly more.  The code can be used with a full blown Arduino board or an AVR microcontroller chip can be programmed and used directly in a circuit.  This keyer is suitable as a standalone keyer or for use permanently installed inside a rig, especially homebrew QRP rigs.  It’s open source code so you can fully customize it to fit your needs and also perhaps learn from it or find coding ideas for other projects.  
+The K3NG Arduino CW Keyer is an open source [Arduino](http://www.arduino.cc/) based CW (Morse Code) keyer with a lot of features and flexibility, rivaling commercial keyers which often cost significantly more.  The code can be used with a full blown Arduino board or an AVR microcontroller chip can be programmed and used directly in a circuit.  This keyer is suitable as a standalone keyer or for use permanently installed inside a rig, especially homebrew QRP rigs.  It’s open source code so you can fully customize it to fit your needs and also perhaps learn from it or find coding ideas for other projects.  
 
 A circuit board and parts kits called the [nanoKeyer](http://nanokeyer.wordpress.com/) is available from DJ0MY, and Hamshop offers a kit called [Open CW Keyer](http://www.hamshop.cz/open-cw-keyer-c27/open-cw-keyer-i196/) which uses this software. [RemoteQTH](http://remoteqth.com/) also offers the [Open Interface](http://remoteqth.com/open-interface.php) which runs this code.
 
