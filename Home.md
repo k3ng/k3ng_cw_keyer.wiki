@@ -64,13 +64,14 @@ A circuit board and parts kits called the [nanoKeyer](http://nanokeyer.wordpress
 * [Training Module](https://github.com/k3ng/k3ng_cw_keyer/wiki/400-CW-Training-Functionality)
 
 ## Videos
-The K3NG Keyer has been feature in the following videos.
+
+* [Getting Started with the K3NG Arduino CW Keyer](https://youtu.be/kNGl_qN3N8M)
 * [K3NG Arduino CW Keyer](https://youtu.be/bb-Y1aKlHXY)
-* [nanoKeyer - K1EL Winkeyer compatible CW contest keyer (Arduino based)](https://youtu.be/B6_KfQ0tk60)
+* [nanoKeyer](https://youtu.be/B6_KfQ0tk60)
 * [CW keyer OZ1JHM Hjalmar Skovholm Hansen](https://youtu.be/XHd9UAVJOLY)
 * [K3NG Keyer on ATmega328 #1](https://youtu.be/D_-1-UKfcJA)
 
-Googling and searching YouTube you will undoubtedly find other videos from users who have built their own implementations of this keyer.  We highly recommend you see what others have done.
+[YouTube videos](https://www.youtube.com/results?search_query=k3ng+cw+keyer)
 
 ## Building
 Check the following pages for information on constructing your own keyer.
