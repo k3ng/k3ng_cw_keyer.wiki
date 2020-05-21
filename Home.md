@@ -1,4 +1,4 @@
-# Welcome to the K3Ng Arduino CW Keyer wiki!
+# Welcome to the K3NG Arduino CW Keyer wiki!
 
 Look to the right for documentation and help topics ---->
 
