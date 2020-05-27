@@ -76,6 +76,7 @@ Commands are preceded with a backslash (” \ “), the key above your Enter key
             cat <filename>          - print filename on SD card
             pl <transmitter> <mS>   - Set PTT lead time
             pt <transmitter> <mS>   - Set PTT tail time
-
+            af ###                  - Set autospace timing factor; 100 = 1.00
+            pf ###                  - Set paddle echo timing factor; 100 = 1.00
 
 ![K3ng keyer CLI](http://radioartisan.files.wordpress.com/2011/03/k3ng-keyer-command-line-interface.png)
