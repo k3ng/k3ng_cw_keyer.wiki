@@ -42,6 +42,32 @@ Command Mode (press button0 to enter command mode and press again to exit)
 *  3. Weighting
 *  4. Dah to Dit Ratio
 
+## Feedback
+
+Most of the commands with provide feedback which is defined by, and be customized with this setting:
+
+    #define command_mode_acknowledgement_character 'R'
+
+For more enhanced feedback, enable FEATURE_COMMAND_MODE_ENHANCED_CMD_ACKNOWLEDGEMENT.  This provides configurable CW message feedback in the settings files:
+
+    #define command_a_iambic_a "A"
+    #define command_b_iambic_b "B"
+    #define command_c_single_paddle "SINGLE"
+    #define command_d_ultimatic "ULT"
+    #define command_h_weight_dit_dah_ratio_default "R"
+    #define command_i_tx_on  "TX ON"
+    #define command_i_tx_off "TX OFF"
+    #define command_k_dit_dah_buffers_on "ON"
+    #define command_k_dit_dah_buffers_off "OFF"
+    #define command_n_paddle_reverse "REV"
+    #define command_n_paddle_normal "NORM"
+    #define command_o_sidetone_off "ST OFF"
+    #define command_o_sidetone_paddle_only "ST PD ONLY"
+    #define command_o_sidetone_on "ST ON"
+    #define command_v_potentiometer_on "POT ON"
+    #define command_v_potentiometer_off "POT OFF"
+    #define command_error "ERR"
+
 ## Options for P Command
 
 The behaviour of the P command (program memory) can be changed with the following compile time options. None of these settings will affect memory programming when using the Command Line Interface (CLI).
