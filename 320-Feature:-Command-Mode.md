@@ -44,7 +44,7 @@ Command Mode (press button0 to enter command mode and press again to exit)
 
 ## Feedback
 
-Most of the commands with provide feedback which is defined by, and be customized with this setting:
+Most of the commands will provide feedback which is defined by and can be customized with this setting:
 
     #define command_mode_acknowledgement_character 'R'
 
