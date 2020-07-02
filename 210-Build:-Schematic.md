@@ -5,7 +5,7 @@ This design will provide you with a basic keyer with command buttons, a potentio
 ![k3ng keyer schematic](https://radioartisan.files.wordpress.com/2011/03/k3ng-keyer-schematic-2012052101.png)
 [Large Version](https://radioartisan.files.wordpress.com/2011/03/k3ng-keyer-schematic-2012052101.png)
 
-**Note:** Ignore the numbers on the outside of the Arduino symbol and refer to the numbers within the box for pin connections (i.e. D2, D3, A0, etc.)  All capacitor values are in microfarads (uF), unless otherwise stated.  No values are super critical and typical tolerance components may be used.  1K ohm resistors are better suited than the 100 ohm transistor base resistors shown in the schematic.  Use 1k resistors; I am in the process of updating the schematic.
+**Note:** Ignore the numbers on the outside of the Arduino symbol and refer to the numbers within the box for pin connections (i.e. D2, D3, A0, etc.)  All capacitor values are in microfarads (uF), unless otherwise stated.  No values are super critical and typical tolerance components may be used.  _**1K ohm resistors are better suited than the 100 ohm transistor base resistors shown in the schematic.  Use 1k resistors; I am in the process of updating the schematic.**_
 
 # Arduino Nano Keyer
 
