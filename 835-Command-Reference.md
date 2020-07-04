@@ -141,7 +141,7 @@ Press button0 to enter command mode and press again to exit.
          3. Weighting
          4. Dah to Dit Ratio
 
-#Memory Macros
+# Memory Macros
 
     \#     Jump to memory #
     \c     Play serial number with cut numbers, then increment
