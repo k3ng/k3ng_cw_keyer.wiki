@@ -1,8 +1,11 @@
 # Command Line Interface ("CLI") (USB Port) (Note: turn on carriage return if using Arduino Serial Monitor program)
 
 CW Keyboard: type what you want the keyer to send (all commands are preceded with a backslash ( \ )
+
 \?     Help                                      (requires FEATURE_SERIAL_HELP)
+
 \/     Paged Help                                (requires FEATURE_SERIAL_HELP)
+
 \#     Play memory #                             (requires FEATURES_MEMORIES; play memories 1 - 10 (0 = memory 10) )
 \a     Iambic A mode
 \b     Iambic B mode
