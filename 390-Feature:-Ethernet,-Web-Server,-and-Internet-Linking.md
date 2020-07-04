@@ -1,6 +1,6 @@
-_This section is under construction_
-
 The K3NG Keyer has code for supporting Ethernet shields and provides a web server and Internet linking capability.
+
+_**Please note that Ethernet shields tend to use Arduino pin 4 for interfacing.  Therefore, you must relocate pin sidetone_line which by default is set for pin 4 to another pin.**_
 
 # Web Server
 
