@@ -1,6 +1,6 @@
 # Basic Unit Schematic
 
-[This design](https://github.com/k3ng/k3ng_cw_keyer/files/4892633/K3NG.Arduino.CW.Keyer.-.Basic.Unit.pdf) will provide you with a basic keyer with command buttons, a potentiometer speed control, speaker sidetone output, and three transmitter outputs.  The lines for connecting a PS2 keyboard are also shown.  The Arduino Uno, Nano, Mega, and other board versions and variants can be used, however the Arduino Mega is highly recommended.
+[This design](https://github.com/k3ng/k3ng_cw_keyer/files/4892651/K3NG.Arduino.CW.Keyer.-.Basic.Unit.pdf) will provide you with a basic keyer with command buttons, a potentiometer speed control, speaker sidetone output, and three transmitter outputs.  The lines for connecting a PS2 keyboard are also shown.  The Arduino Uno, Nano, Mega, and other board versions and variants can be used, however the Arduino Mega is highly recommended.
 
 **Note:** Ignore the numbers on the outside of the Arduino symbol and refer to the numbers within the box for pin connections (i.e. D2, D3, A0, etc.)  All capacitor values are in microfarads (uF), unless otherwise stated.  No values are super critical and typical tolerance components may be used.
 
