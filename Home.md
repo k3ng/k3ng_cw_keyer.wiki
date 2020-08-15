@@ -18,48 +18,48 @@ A circuit board and parts kits called the [nanoKeyer](http://nanokeyer.wordpress
 * CW speed adjustable from 1 to 999 WPM
 * Up to six selectable transmitter keying lines
 * Programming and interfacing via USB port (“command line interface”)
-* [USB or PS2 Keyboard Interface](https://github.com/k3ng/k3ng_cw_keyer/wiki/Feature:-Keyboard-&-Mouse#ps2--usb-keyboard-interface) for CW keyboard operation without a computer
+* [USB or PS2 Keyboard Interface](https://github.com/k3ng/k3ng_cw_keyer/wiki/340-Feature:-Keyboard-&-Mouse#ps2--usb-keyboard-interface) for CW keyboard operation without a computer
 * Logging and Contest Program Interfacing via K1EL Winkey 1.0 and 2.0 interface protocol emulation
 * Optional PTT outputs with configurable lead, tail, and hang times
 * Optional LCD Display – [Classic 4 bit mode](http://arduino.cc/en/Tutorial/LiquidCrystal) , [Adafruit I2C RGB](http://ladyada.net/make/rgblcdshield/) display and [I2C Character Backpack](https://www.adafruit.com/product/292) or [YourDuino I2C LCD Display](http://arduino-info.wikispaces.com/LCD-Blue-I2C)
 * Up to 12 memories with macros
 * Serial numbers
 * CW keyboard (via a terminal server program like Putty or the Arduino Serial program)
-* [Speed potentiometer](https://github.com/k3ng/k3ng_cw_keyer/wiki/Feature:-Speed-Control) (optional – speed also adjustable with commands)
-* [QRSS and HSCW](https://github.com/k3ng/k3ng_cw_keyer/wiki#qrss-slow-speed-cw)
-* [Beacon / Fox mode](https://github.com/k3ng/k3ng_cw_keyer/wiki#beacon-mode)
-* [Iambic A and B](https://github.com/k3ng/k3ng_cw_keyer/wiki#iambic-modes)
-* [Straight key support](https://github.com/k3ng/k3ng_cw_keyer/wiki#straight-key-support)
-* [Ultimatic mode](https://github.com/k3ng/k3ng_cw_keyer/wiki#ultimatic-mode)
-* [Bug mode](https://github.com/k3ng/k3ng_cw_keyer/wiki#bug-mode)
-* [CMOS Super Keyer Iambic B Timing](https://github.com/k3ng/k3ng_cw_keyer/wiki#cmos-super-keyer-timing)
-* [Paddle reverse](https://github.com/k3ng/k3ng_cw_keyer/wiki#paddle-reverse)
-* [Hellschreiber mode](https://github.com/k3ng/k3ng_cw_keyer/wiki#hellschreiber) (keyboard sending, memory macro, beacon)
+* [Speed potentiometer](https://github.com/k3ng/k3ng_cw_keyer/wiki/360-Feature:-Speed-Control) (optional – speed also adjustable with commands)
+* [QRSS and HSCW](https://github.com/k3ng/k3ng_cw_keyer/wiki/392-Feature:-QRSS-(Slow-Speed-CW)-and-HSCW-(High-Speed-CW))
+* [Beacon / Fox mode](https://github.com/k3ng/k3ng_cw_keyer/wiki/850-Beacon-Operation)
+* [Iambic A and B](https://github.com/k3ng/k3ng_cw_keyer/wiki/400-Operating-Modes#iambic-modes)
+* [Straight key support](https://github.com/k3ng/k3ng_cw_keyer/wiki/400-Operating-Modes#straight-key-support)
+* [Ultimatic mode](https://github.com/k3ng/k3ng_cw_keyer/wiki/400-Operating-Modes#ultimatic-mode)
+* [Bug mode](https://github.com/k3ng/k3ng_cw_keyer/wiki/400-Operating-Modes#bug-mode)
+* [CMOS Super Keyer Iambic B Timing](https://github.com/k3ng/k3ng_cw_keyer/wiki/400-Operating-Modes#cmos-super-keyer-timing)
+* [Paddle reverse](https://github.com/k3ng/k3ng_cw_keyer/wiki/400-Operating-Modes#paddle-reverse)
+* [Hellschreiber mode](https://github.com/k3ng/k3ng_cw_keyer/wiki/395-Feature:-Hellschreiber) (keyboard sending, memory macro, beacon)
 * Farnsworth Timing
 * Adjustable frequency sidetone
 * Sidetone disable / sidetone high/low output for keying outboard audio oscillator
-* [Command mode](https://github.com/k3ng/k3ng_cw_keyer/wiki/Feature:-Command-Mode) for using the paddle to change settings, program memories, etc.
+* [Command mode](https://github.com/k3ng/k3ng_cw_keyer/wiki/320-Feature:-Command-Mode) for using the paddle to change settings, program memories, etc.
 * Keying Compensation
-* [Dah to Dit Ratio adjustment](https://github.com/k3ng/k3ng_cw_keyer/wiki#cw-dah-to-dit-ratio-adjust)
+* [Dah to Dit Ratio adjustment](https://github.com/k3ng/k3ng_cw_keyer/wiki/410-Timing-Adjustments#cw-dah-to-dit-ratio-adjust)
 * Weighting
-* [Callsign receive practice](https://github.com/k3ng/k3ng_cw_keyer/wiki#receive-callsign-practice)
+* [Callsign receive practice](https://github.com/k3ng/k3ng_cw_keyer/wiki/495-CW-Training-Functionality#receive-and-keyboard-interactive-receive-practice)
 * Send practice
 * Memory stacking
-* [“Dead Operator Watchdog”](https://github.com/k3ng/k3ng_cw_keyer/wiki#dead-operator-watchdog)
-* [Autospace](https://github.com/k3ng/k3ng_cw_keyer/wiki#autospace)
+* [“Dead Operator Watchdog”](https://github.com/k3ng/k3ng_cw_keyer/wiki/381-Feature:-Dead-Operator-Watchdog)
+* [Autospace](https://github.com/k3ng/k3ng_cw_keyer/wiki/410-Timing-Adjustments#autospace)
 * Wordspace Adjustment
-* [Pre-configured and Custom Prosigns](https://github.com/k3ng/k3ng_cw_keyer/wiki#prosigns)
+* [Pre-configured and Custom Prosigns](https://github.com/k3ng/k3ng_cw_keyer/wiki/425-Prosigns)
 * Non-volatile storage of most settings
 * Modular code design allowing selection of features and easy code modification
 * Non-English Character Support
-* [CW Receive Decoder](https://github.com/k3ng/k3ng_cw_keyer/wiki#cw-decoder)
-* [Rotary Encoder Speed Control](https://github.com/k3ng/k3ng_cw_keyer/wiki/Feature:-Speed-Control#mayhew-labs-led-ring)
-* [Sleep Mode](https://github.com/k3ng/k3ng_cw_keyer/wiki#sleep-mode)
-* [USB Mouse Support](https://github.com/k3ng/k3ng_cw_keyer/wiki/Feature:-Keyboard-&-Mouse#usb-mouse)
-* [Mayhew LED Ring Support](https://github.com/k3ng/k3ng_cw_keyer/wiki/Feature:-Speed-Control#mayhew-labs-led-ring)
-* [Alphabet Sending Practice](https://github.com/k3ng/k3ng_cw_keyer/wiki#alphabet-code-practice-mode)
+* [CW Receive Decoder](https://github.com/k3ng/k3ng_cw_keyer/wiki/385-Feature:-CW-Decoder)
+* [Rotary Encoder Speed Control](https://github.com/k3ng/k3ng_cw_keyer/wiki/360-Feature:-Speed-Control#rotary-encoder-speed-control)
+* [Sleep Mode](https://github.com/k3ng/k3ng_cw_keyer/wiki/387-Feature:-Sleep)
+* [USB Mouse Support](https://github.com/k3ng/k3ng_cw_keyer/wiki/340-Feature:-Keyboard-&-Mouse#usb-mouse)
+* [Mayhew LED Ring Support](https://github.com/k3ng/k3ng_cw_keyer/wiki/360-Feature:-Speed-Control#mayhew-labs-led-ring)
+* [Alphabet Sending Practice](https://github.com/k3ng/k3ng_cw_keyer/wiki/495-CW-Training-Functionality#alphabet-send-practice)
 * QLF / “Messy” Straight Key Emulation
-* [USB Keyboard HID](https://github.com/k3ng/k3ng_cw_keyer/wiki/Feature:-Keyboard-&-Mouse#usb-keyboard) (Human Interface Device) Interface (Keyer = keyboard for your computer)
+* [USB Keyboard HID](https://github.com/k3ng/k3ng_cw_keyer/wiki/340-Feature:-Keyboard-&-Mouse#usb-keyboard) (Human Interface Device) Interface (Keyer = keyboard for your computer)
 * [TX/RX Sequencer](https://github.com/k3ng/k3ng_cw_keyer/wiki/383-Feature:-Sequencer)
 * [Training Module](https://github.com/k3ng/k3ng_cw_keyer/wiki/400-CW-Training-Functionality)
 
