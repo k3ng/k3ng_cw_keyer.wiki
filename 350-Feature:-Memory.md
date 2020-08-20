@@ -1,13 +1,13 @@
 # Memory Operation and Memory Macros
 
 ## Operation
-Memories can be manually played using memory buttons 1 through 5, or using the \# command in the command line interface (for example, \1 plays memory 1).  In command mode the memories can be sent without transmitting by entering the number of the memory.
+Memories can be manually played using memory buttons, or using the \# command in the command line interface (for example, \1 plays memory 1).  In command mode the memories 1 through 5 (limited only by default code) can be played without transmitting by entering the number of the memory.
 
-Memories are programmed using the command line interface \p# command or in command mode using the P command.
+Memories are programmed using the command line interface \p# command or in command mode by either using the P command or pressing the memory button.
 
 To program memory 1 with CQ CQ CQ DE K3NG, the command line entry would be \p1CQ CQ CQ DE K3NG.
 
-To program memory 1 using command mode, enter command mode by pressing the command button and sending the P command followed by the number of the memory you wish to program.  After hearing a beep, send in CW the code to be stored and when finished, hit the command button to exit programming.  The keyer will then play back the memory.  If the keyer didn’t recognize a character you sent it will send a question mark in its place.
+To program a memory using command mode, enter Command Mode by pressing the Command button and sending the P command followed by the number of the memory you wish to program (or press the memory button).  After hearing a beep, send in CW the code to be stored and when finished, hit the command button to exit programming.  The keyer will then play back the memory.  If the keyer didn’t recognize a character you sent it will send a question mark in its place.
 
 ## Macros
 
@@ -45,7 +45,7 @@ The number of memories is set at compile time using these lines in keyer_setting
 
 Up to 12 memories can be configured, with some caveats.  Nine memories are supported in the CLI and in memory macros, and the full 12 are supported with the PS2 keyboard, or the keypad feature (either the 4x3 or 4x4 variant).
 
-memory_area_end defines the end EEPROM location for the entire bank of memory. The available memory area is divided up evenly between the memories. The example settings above will result in 12 memories each with 75 bytes, or 75 characters.
+memory_area_end defines the end EEPROM location for the entire bank of memory. The available memory area is divided up evenly between the memories. The example settings above will result in 12 memories each with 75 bytes, or 75 characters (which includes spaces).
 
 ## EEPROM / NonVolatile Settings
 
