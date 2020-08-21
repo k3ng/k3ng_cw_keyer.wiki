@@ -99,13 +99,13 @@ In version 2019.05.17.02 of the K3NG keyer code the parameters that are saved to
 
 ### Storage of memories in the onboard EEPROM
 
-The K3NG keyer reserves the first 113 bytes of EEPROM for the saving of the keyer parameters listed above. The balance of the available EEPROM is divided up evenly amongst the number of memories specified. The number of memories is set by the variable **number_of_memories** and this is done in the header file _keyer_settings.h_.
+The K3NG keyer reserves the first 120 bytes of EEPROM for the saving of the keyer parameters listed above. The balance of the available EEPROM is divided up evenly amongst the number of memories specified. The number of memories is set by the variable **number_of_memories** and this is done in the header file _keyer_settings.h_.
 
-The amount of available EEPROM memory will depend on the processor in use on the board. For example, the Arduino Nano and Arduino Uno using the ATMega328P processor have 1024 bytes of EEPROM, while the Arduino Mega using the ATMega2560 processor has 4096 byes of EEPROM. The amount available to the keyer is specified by the setting of **memory_area_end** in the header file _keyer_settins.h_. You need to set this variable so that it matches the amount of EEPROM on the board/processor in use.
+The amount of available EEPROM memory will depend on the processor in use on the board. For example, the Arduino Nano and Arduino Uno using the ATMega328P processor have 1024 bytes of EEPROM, while the Arduino Mega using the ATMega2560 processor has 4096 byes of EEPROM. The amount available to the keyer is specified by the setting of **memory_area_end** in the header file _keyer_settins.h_. You need to set this variable so that it matches the amount of EEPROM on the board/processor in use. From 2020 the code versions now automatically determine the amount of EEPROM available in the processor.
 
-For example, an ATMega2560 board with 4096 bytes of EEPROM, when configured for the maximum number of 12 memories, will permit each memory to store (4096-113)/12 = 331 characters (including spaces) per memory.
-If you configured that same keyer, using an ATmega2560 processor, with just 1 memory (say, to use the unit as a beacon), then that single memory could store up to (4096-113)/1 = 3983 characters (including spaces).
-An Arduino Uno board with 1024 bytes of EEPROM, when configured for 5 memories, will permit each memory to store (1024-113)/5 = 182 characters (including spaces) per memory.
+For example, an ATMega2560 board with 4096 bytes of EEPROM, when configured for the maximum number of 12 memories, will permit each memory to store (4096-120)/12 = 331 characters (including spaces) per memory.
+If you configured that same keyer, using an ATmega2560 processor, with just 1 memory (say, to use the unit as a beacon), then that single memory could store up to (4096-120)/1 = 3976 characters (including spaces).
+An Arduino Uno or Arduino Nano board with 1024 bytes of EEPROM, when configured for 5 memories, will permit each memory to store (1024-120)/5 = 180 characters (including spaces) per memory.
 
 ### Erasing/Resetting EEPROM
 If new features are added to the software that require new keyer parameters to be stored in EEPROM, then the amount of EEPROM used for parameter storage could change. This affects the structure of the data saved to the EEPROM and could require more than the 113 bytes previously reserved for this purpose.
