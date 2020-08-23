@@ -1,6 +1,6 @@
 # Configuration
 
-To enable Command Mode, enable FEATURE_COMMAND_MODE in your settings file.  FEATURE_COMMAND_MODE requires FEATURES_BUTTONS.
+To enable Command Mode, enable FEATURE_COMMAND_MODE in your features and options file (usually [https://github.com/k3ng/k3ng_cw_keyer/blob/master/k3ng_keyer/keyer_features_and_options.h](keyer_features_and_options.h).  FEATURE_COMMAND_MODE requires FEATURES_BUTTONS.
 
 # Operation
 
@@ -83,3 +83,9 @@ Remove all the trailing spaces from memories programmed in command mode with thi
 Limit the number of consecutive wordspaces that will be written to a memory with this option:
 
     #define program_memory_limit_consec_spaces 1
+
+### Command Mode Active LED
+
+If you would like to have an LED activate when in command mode, define this pin and have it power an LED:
+
+    #define command_mode_active_led 0
