@@ -84,7 +84,7 @@ Limit the number of consecutive wordspaces that will be written to a memory with
 
     #define program_memory_limit_consec_spaces 1
 
-### Command Mode Active LED
+## Command Mode Active LED
 
 If you would like to have an LED activate when in command mode, define this pin and have it power an LED:
 
