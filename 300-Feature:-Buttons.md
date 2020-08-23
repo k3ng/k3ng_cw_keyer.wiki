@@ -1,13 +1,13 @@
-# Command Buttons
+# Buttons
 ## Hardware Setup
 The command buttons are multiplexed; a series of buttons separated by a resistor between each so that they can share a single analog pin. The software will detect the resistance and determine which button was pushed. You must use the same value of resistor between each button. On the [schematic](https://github.com/k3ng/k3ng_cw_keyer/wiki/Build:-Schematic) these are labeled R8-R12 and are 1k by default. R7 is a resistor with a default value of 10k. If you change the value of either of these resistors you much adjust the software.
 
 ## Configuring Software
 To enable the command buttons, uncomment this line in keyer_features_and_options.h prior to compiling:
 
-    #define FEATURE_COMMAND_BUTTONS
+    #define FEATURE_BUTTONS
 
-Button 0 is the command button.  Pressing it will put the keyer into command mode which is described in detail below.  Holding down the command button and pressing the left or right paddles will increase or decrease the CW speed.
+Button 0 is the "command button".  If FEATURE_COMMAND_MODE is enabled, pressing button 0 will put the keyer into command mode which is described in detail below.  Holding down the command button and pressing the left or right paddles will increase or decrease the CW speed.  If FEATURE_COMMAND_MODE is disabled, a single press of the command button will do nothing.
 
 Buttons 1 through 12 will play memories when momentarily depressed.  To have a memory autorepeat (such as for doing a repetitive CQ), hold down the memory button and tap the left paddle.  Holding buttons 1 through 6 down for a half second will switch the transmitter (1 through 6), if multiple PTT lines are enabled.
 
