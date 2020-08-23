@@ -1,6 +1,6 @@
 # Configuration
 
-To enable Command Mode, enable FEATURE_COMMAND_MODE in your features and options file (usually [https://github.com/k3ng/k3ng_cw_keyer/blob/master/k3ng_keyer/keyer_features_and_options.h](keyer_features_and_options.h).  FEATURE_COMMAND_MODE requires FEATURES_BUTTONS.
+To enable Command Mode, enable FEATURE_COMMAND_MODE in your features and options file (usually [https://github.com/k3ng/k3ng_cw_keyer/blob/master/k3ng_keyer/keyer_features_and_options.h](keyer_features_and_options.h) ).  FEATURE_COMMAND_MODE requires FEATURES_BUTTONS.
 
 # Operation
 
