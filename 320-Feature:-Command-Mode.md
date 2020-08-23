@@ -1,4 +1,8 @@
-# Command Mode
+# Configuration
+
+To enable Command Mode, enable FEATURE_COMMAND_MODE in your settings file.  FEATURE_COMMAND_MODE requires FEATURES_BUTTONS.
+
+# Operation
 
 To _enter_ command mode, press button 0, the command button and you will hear a “boop beep”. After the beep you can enter various commands by sending character using the paddle.  (Note: if you’re in bug or straight key mode, you will temporarily be switched to iambic in command mode.)
 
