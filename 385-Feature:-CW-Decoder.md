@@ -18,7 +18,7 @@ If external tone decoding hardware is used, cw_decoder_pin is a straight digital
 
 ### DSP Audio Tone Decoder
 
-To activate the audio tone decoder in software, activate OPTION_CW_DECODER_GOERTZEL_AUDIO_DETECTOR. This option compiles in a [Goertzel DSP](http://en.wikipedia.org/wiki/Goertzel_algorithm) audio detector.  The code used in the CW keyer was originally written by Hjalmar skovholm Hansen, OZ1JHM  and is described further on [his project web page](http://www.skovholm.com/cwdecoder).  When using this option cw_decoder_pin must be an analog pin, such as A1, A2, A3, etc.
+To activate the audio tone decoder in software, activate OPTION_CW_DECODER_GOERTZEL_AUDIO_DETECTOR. This option compiles in a [Goertzel DSP](http://en.wikipedia.org/wiki/Goertzel_algorithm) audio detector.  The code used in the CW keyer was originally written by Hjalmar skovholm Hansen, OZ1JHM  and is described further on [his project web page](http://www.skovholm.com/cwdecoder).  When using this option the input pin is cw_decoder_audio_input_pin itnmust be an analog pin, such as A1, A2, A3, etc.
 
 The DSP audio tone decoder requires two library files: [goertzel.h](https://github.com/k3ng/k3ng_cw_keyer/blob/master/libraries/goertzel.h) and [goertzel.cpp](https://github.com/k3ng/k3ng_cw_keyer/blob/master/libraries/goertzel.cpp).  Goertzel.h contains several settings:
 
