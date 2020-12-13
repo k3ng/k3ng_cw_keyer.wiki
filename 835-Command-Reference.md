@@ -75,7 +75,7 @@ Note: Turn on carriage return if using the Arduino Serial Monitor program.
 
 ## Extended CLI Commands
 
-These commands are accessed with backslash colon (Example: \:eepromdump<return> ) and require OPTION_EXCLUDE_EXTENDED_CLI_COMMANDS to be disabled.
+These commands are accessed with backslash colon (Example: \\:eepromdump<return> ) and require OPTION_EXCLUDE_EXTENDED_CLI_COMMANDS to be disabled.
 
 ### SD Card Related
 
