@@ -69,6 +69,7 @@ Note: Turn on carriage return if using the Arduino Serial Monitor program.
             pt <transmitter> <mS>   - Set PTT tail time
             af ###                  - Set autospace timing factor; 100 = 1.00
             pf ###                  - Set paddle echo timing factor; 100 = 1.00
+            comp ###                - Set keying compensation; 0 to 255 mS
     CW Keyboard: type what you want the keyer to send (all commands are preceded with a backslash ( \ )
 
 
@@ -93,7 +94,9 @@ These commands are accessed with backslash colon (Example: \\:eepromdump<return>
     pt [transmitter] [mS]   - Set PTT tail time
     pa [transmitter] [mS]   - Set the Active time for the sequencer
     pi [transmitter] [mS]   - Set the Inactive time for the sequencer
+    comp [mS]               - Set keying compensation time
     timing                  - Lists, in the terminal window, the lead and tail times on the PTT lines for each of the six possible transmitter outputs
+
 
 
 # Buttons
