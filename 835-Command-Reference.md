@@ -127,6 +127,7 @@ Press button0 to enter command mode and press again to exit.
     N  Toggle paddle reverse
     O  Toggle sidetone on / off
     P#(#) Program a memory
+    Q  Adjust keying compensation (left paddle = increase, right paddle = decrease)
     R####  Set serial number to ####
     S  Alphabet code practice (FEATURE_ALPHABET_SEND_PRACTICE)
     T  Tune mode
