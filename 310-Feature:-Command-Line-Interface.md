@@ -79,4 +79,8 @@ Commands are preceded with a backslash (” \ “), the key above your Enter key
             af ###                  - Set autospace timing factor; 100 = 1.00
             pf ###                  - Set paddle echo timing factor; 100 = 1.00
 
+The extended CLI commands require a space after the \: and between the parameters, so a command to set the tail time to 200mS would be -
+\:pt 1 200
+Where the 1 signifies tx1 and 200 is 200mS
+
 ![K3ng keyer CLI](http://radioartisan.files.wordpress.com/2011/03/k3ng-keyer-command-line-interface.png)
