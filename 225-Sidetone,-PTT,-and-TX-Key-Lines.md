@@ -37,7 +37,7 @@ Note that if you activate PTT lead time, you should activate tail time as well, 
 
 It is noted that even with PTT lead and tail times set to zero, when playing a memory the PTT line remains active at the end of the message for a period of one inter-character space (3 elements). When playing a memory the PTT line does not become inactive between characters or words.
 
-When in manual mode, with PTT hang time set to zero, the PTT line goes inactive immediately each dit or dah completes, ie. it follows the tx output line
+When in manual mode, with PTT hang time set to zero, the PTT line goes inactive immediately each dit or dah completes, ie. it follows the tx output line. Setting the PTT hang time to 1.0 will hold the PTT active between dits and dahs, between characters and for 1 wordspace time between words.
 
 For testing purposes the PTT line can be manually toggled on and off using the \u CLI command.
 
