@@ -35,7 +35,7 @@ PTT tail time is invoked when sending code automatically, such as via a memory p
 
 Note that if you activate PTT lead time, you should activate tail time as well, otherwise PTT lead time will be invoked before each dit or dah, significantly slowing down the sending speed.
 
-It is noted that even with PTT lead and tail times set to zero, when playing a memory the PTT line remains active at the end of the message for a period of one inter-character space (3 elements). When playing a memory the PTT line does not become inactive between characters or words.
+It is noted that even with PTT lead and tail times set to zero, when playing a memory the PTT line remains active at the end of the message for a period of one inter-character space (3 elements). When playing a memory the PTT line does not become inactive between characters or words. This characteristic can be toggled on and off using the \\" command from the CLI and by using the Winkey functionality. See the section about PTT Buffered Hold near the end of this page. 
 
 When in manual mode, with PTT hang time set to zero, the PTT line goes inactive immediately each dit or dah completes, ie. it follows the tx output line. Setting the PTT hang time to 1.0 will hold the PTT active between dits and dahs, between characters and for 1 wordspace time between words.
 
