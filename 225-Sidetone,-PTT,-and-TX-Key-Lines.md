@@ -31,9 +31,13 @@ Hang time can be set by modifying this line in keyer_settings.h:
 
     #define default_ptt_hang_time_wordspace_units 0.0
 
-PTT tail time is invoked when sending code automatically, such as via a memory play, the CLI, the PS2 keyboard, or Winkey interface emulation.  PTT hang time is invoked for manual sending using the paddle and is speed (wpm) dependent.
+PTT tail time is invoked when sending code automatically, such as via a memory play, beacon mode, the CLI, the PS2 keyboard, or Winkey interface emulation.  PTT hang time is invoked for manual sending using the paddle and is speed (wpm) dependent.
 
 Note that if you activate PTT lead time, you should activate tail time as well, otherwise PTT lead time will be invoked before each dit or dah, significantly slowing down the sending speed.
+
+It is noted that even with PTT lead and tail times set to zero, when playing a memory the PTT line remains active at the end of the message for a period of one inter-character space (3 elements). When playing a memory the PTT line does not become inactive between characters or words.
+
+When in manual mode, with PTT hang time set to zero, the PTT line goes inactive immediately each dit or dah completes, ie. it follows the tx output line
 
 For testing purposes the PTT line can be manually toggled on and off using the \u CLI command.
 
