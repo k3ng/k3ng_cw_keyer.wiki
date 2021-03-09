@@ -6,7 +6,7 @@ Enabling FEATURE_BEACON_SETTING will cause the keyer to go into beacon mode at b
 
 Enabling OPTION_BEACON_MODE_MEMORY_REPEAT_TIME provides a delay between each play out of memory 1 when in beacon mode. The delay time is adjusted by command mode Y, or PS2 or CLI commands.
 
-Enabling OPTION_BEACON_MODE_PTT_TAIL_TIME provides PTT tail time after each time the message is played when in beacon mode. PTT tail time can be set in the file keyer_settings.h or by using the CLI command \:pt <tx#> <tail time>.
+Enabling OPTION_BEACON_MODE_PTT_TAIL_TIME provides PTT tail time after each time the message is played when in beacon mode. PTT tail time can be set in the file keyer_settings.h or by using the CLI command \\:pt <tx#> <tail time>.
 
 # SD Card Based Beacon
 
