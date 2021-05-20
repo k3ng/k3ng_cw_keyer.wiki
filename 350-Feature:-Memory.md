@@ -3,11 +3,11 @@
 ## Operation
 Memories can be manually played using memory buttons, or using the \# command in the command line interface (for example, \1 plays memory 1).  In command mode the memories 1 through 5 (limited only by default code) can be played without transmitting by entering the number of the memory.
 
-Memories are programmed using the command line interface \p# command or in command mode by either using the P command or pressing the memory button.
+Memories are programmed using the command line interface \p# command, the PS2 keyboard or in Command Mode by pressing the memory button or using the P command.
 
 To program memory 1 with CQ CQ CQ DE K3NG, the command line entry would be \p1CQ CQ CQ DE K3NG.
 
-To program a memory using command mode, enter Command Mode by pressing the Command button and sending the P command followed by the number of the memory you wish to program (or press the memory button).  After hearing a beep, send in CW the code to be stored and when finished, hit the command button to exit programming.  The keyer will then play back the memory.  If the keyer didn’t recognize a character you sent it will send a question mark in its place.
+To program a memory using command mode, enter Command Mode by pressing the Command button and press the memory button, or send the P command followed by the number of the memory you wish to program.  After hearing a beep, send in CW the code to be stored and when finished, hit the command button to exit programming.  The keyer will then play back the memory without transmitting.  If the keyer didn’t recognize a character you sent it will send a question mark in its place.
 
 ## Macros
 
@@ -35,6 +35,8 @@ Macros can be placed in memories to do some cool things. Some macros include:
     \+       Prosign the next two characters
 
 (Note that both command line commands and CW memories are case insensitive.)
+
+(Also note that macros cannot be programmed into a memory from Command Mode. This is because the backslash character \ (that precedes all macro commands) is not a recognised or assigned morse code character. Therefore it is not possible to use the paddles to store a \ in a memory. Macros can be programmed into a memory by using the CLI or a PS2 keyboard)
 
 ## Software Configuration
 
