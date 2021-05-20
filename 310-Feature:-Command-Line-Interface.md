@@ -79,7 +79,7 @@ Commands are preceded with a backslash (” \ “), the key above your Enter key
             af ###                  - Set autospace timing factor; 100 = 1.00
             pf ###                  - Set paddle echo timing factor; 100 = 1.00
 
-The extended CLI commands require a space after the \\:COMMAND and between the parameters. A command to set the tail time to 200mS using the pt extended CLI command would be -
+The extended CLI commands require a space after the \\:COMMAND and between the parameters. A command to set the tail time for transmitter number 1 to 200mS, using the pt extended CLI command would be -
 
             \:pt 1 200
 
