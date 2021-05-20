@@ -12,14 +12,15 @@ To switch to Iambic B mode, use the B command in command mode or \b in the comma
 
 ### Single Paddle Key Support
 
-To use the keyer in single paddle mode, when in Command Mode enter a C, or from the commnad line interface enter \c.
+To use the keyer in single paddle mode, when in Command Mode enter a C, or from the Commnad Line Interface enter \c.
 
 ### Straight Key Support
 
 There are two ways to use a straight key with the keyer:
 
-Go into straight key mode by holding down the right paddle when powering up or power resetting.  This places the keyer exclusively in straight key mode with very limited functionality.
-Activate FEATURE_STRAIGHT_KEY in features_and_options.h and define pin_straight_key in keyer_pin_settings.h .  Grounding the pin with a straight key will give you straight key operation in parallel with paddle operation and still give you access to the all the normal keyer functionality.  (The straight key does not work in command mode, however it can be used to program memories when used with FEATURE_STRAIGHT_KEY. )
+Go directly into straight key mode by holding down the right paddle when powering up or power resetting. This places the keyer exclusively in straight key mode with very limited functionality.
+
+Activate FEATURE_STRAIGHT_KEY in features_and_options.h and define pin_straight_key in keyer_pin_settings.h . Grounding the pin with a straight key will give you straight key operation in parallel with paddle operation and still give you access to the all the normal keyer functionality. (The straight key does not work in command mode, however it can be used to program memories when used with FEATURE_STRAIGHT_KEY.)
 
 ### Bug Mode
 
