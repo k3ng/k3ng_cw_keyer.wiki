@@ -19,6 +19,7 @@ To use the keyer in single paddle mode, when in Command Mode enter a C, or from 
 There are two ways to use a straight key with the keyer:
 
 Go directly into straight key mode by holding down the right (dah) paddle when powering up or power resetting. This places the keyer into straight key "pass through" mode with the dit paddle pin as the straight key contact and it is exclusively in straight key mode with very limited functionality. 
+Note: If OPTION_SAVE_MEMORY_NANOKEYER is enabled then it is not possible to go into this straight key mode by holding down the right (dah) paddle.
 
 Alternatively, activate FEATURE_STRAIGHT_KEY in features_and_options.h and define pin_straight_key in keyer_pin_settings.h . Grounding the pin with a straight key will give you straight key operation in parallel with paddle operation and still give you access to the all the normal keyer functionality. (The straight key does not work in command mode, however it can be used to program memories when used with FEATURE_STRAIGHT_KEY.)
 
