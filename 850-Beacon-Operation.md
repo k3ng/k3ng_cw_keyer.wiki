@@ -4,7 +4,7 @@ Enabling FEATURE_BEACON and grounding left paddle at boot up will cause the keye
 
 Once the keyer is in this mode it can only be stopped by resetting the processor. The code for this continuous playing of memory 1 does not look at the paddle states nor any of the buttons (command or memory).
 
-Enabling FEATURE_BEACON_SETTING will cause the keyer to go into beacon mode at boot up if an EEPROM setting is enabled (\\_ CLI Command).
+Enabling FEATURE_BEACON_SETTING will cause the keyer to go into beacon mode at boot up if an EEPROM setting is enabled ( \\_ CLI Command).
 
 Enabling OPTION_BEACON_MODE_MEMORY_REPEAT_TIME provides a delay between each play out of memory 1 when in beacon mode. The delay time is adjusted by command mode Y, or PS2 or CLI commands.
 
