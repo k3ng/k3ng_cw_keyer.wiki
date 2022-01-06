@@ -57,7 +57,7 @@ Note: Turn on carriage return if using the Arduino Serial Monitor program.
     \_     Beacon Mode at Boot Up Enable / Disable (requires FEATURE_BEACON_SETTING)
     \;     CW Send Inhibit Enable / Disable
     \\     Immediately clear the buffer, stop memory sending, etc.
-    \:     Extended CLLI commands
+    \:     Extended CLI commands
             eepromdump              - do a byte dump of EEPROM for troubleshooting
             saveeeprom <filename>   - store EEPROM in a file
             loadeeprom <filename>   - load into EEPROM from a file
