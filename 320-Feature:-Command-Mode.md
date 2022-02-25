@@ -38,7 +38,7 @@ Command Mode (press button0 to enter command mode and press again to exit)
 * X  Exit command mode (you can also press the command button (button0) to exit)
 * Y#### Change memory repeat delay to #### mS
 * Z  Autospace On/Off
-* '#'  Play a memory without transmitting
+* '#'  Play a memory without transmitting  eg. enter '1' with the paddles to play the first memory without transmitting
 * =  Enable / disable PTT Line
 * ?  Status
 *  1. Speed in WPM
