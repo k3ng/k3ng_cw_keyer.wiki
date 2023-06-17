@@ -12,7 +12,7 @@ Enable the SD card functionality with FEATURE_SD_CARD_SUPPORT in your features f
 
 Note that pin 4 is used by default for the sidetone line.  So if you do not change your sidetone pin, every time the SD card is accessed by the keyer, you'll hear clicking in the sidetone speaker.  This does not appear to hurt anything, nor does sidetone on the SD card SPI SS line harm anything either.
 
-# SD Commands
+# SD Commands (from the CLI)
 
 
     \:ls <directory>                : List files
