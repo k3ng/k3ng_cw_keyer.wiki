@@ -28,7 +28,8 @@ A circuit board and parts kits called the [nanoKeyer](http://nanokeyer.wordpress
 * [Speed potentiometer](https://github.com/k3ng/k3ng_cw_keyer/wiki/360-Feature:-Speed-Control) (optional – speed also adjustable with commands)
 * [QRSS and HSCW](https://github.com/k3ng/k3ng_cw_keyer/wiki/392-Feature:-QRSS-(Slow-Speed-CW)-and-HSCW-(High-Speed-CW))
 * [Beacon / Fox mode](https://github.com/k3ng/k3ng_cw_keyer/wiki/850-Beacon-Operation)
-* [Iambic A and B](https://github.com/k3ng/k3ng_cw_keyer/wiki/400-Operating-Modes#iambic-modes)
+* [Iambic A and B modes](https://github.com/k3ng/k3ng_cw_keyer/wiki/400-Operating-Modes#iambic-modes)
+* [Single lever paddle mode]
 * [Straight key support](https://github.com/k3ng/k3ng_cw_keyer/wiki/400-Operating-Modes#straight-key-support)
 * [Ultimatic mode](https://github.com/k3ng/k3ng_cw_keyer/wiki/400-Operating-Modes#ultimatic-mode)
 * [Bug mode](https://github.com/k3ng/k3ng_cw_keyer/wiki/400-Operating-Modes#bug-mode)
