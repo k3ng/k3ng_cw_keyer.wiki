@@ -8,6 +8,6 @@ This feature emulates someone sending with their left foot.  Activate with FEATU
     #define qlf_dah_min 100
     #define qlf_on_by_default 0
 
-QLF mode is activate in the command line interface using the \{  command.
+QLF mode is activated in the command line interface using the \\{  command.
 
 Have fun!
