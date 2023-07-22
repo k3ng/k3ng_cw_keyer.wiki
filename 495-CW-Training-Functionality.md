@@ -79,7 +79,7 @@ The Wordsworth method was created by George Allison, K1IG, and was described in 
 
     WPM:27 Wordspace:8 Effective WPM:17 Repetition:3
 
-The default language for the Wordworth practice is English, however multi-language support is in progress.  There is are Czech and Norwegian translations and at the time of this writing a German translation is in progress.  To enable a translation, uncomment one of these lines in your features file:
+The default language for the Wordworth practice is English, however multi-language support is in progress.  There are Czech and Norwegian translations and at the time of this writing a German translation is in progress.  To enable a translation, uncomment one of these lines in your features file:
 
     #define OPTION_WORDSWORTH_CZECH
     #define OPTION_WORDSWORTH_NORSK
