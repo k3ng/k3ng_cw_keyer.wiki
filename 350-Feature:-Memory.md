@@ -38,7 +38,7 @@ Macros can be placed in memories to do some cool things. Some macros include:
 
 Also note that macros cannot be programmed into a memory from Command Mode. This is because the backslash character \ (that precedes all macro commands) is not a recognised or assigned morse code character. Therefore it is not possible to use the paddles to store a \ in a memory. Macros can be programmed into a memory by using the CLI or a PS2 keyboard.
 
-### UPDATE###  - it turns out that the backslash character can be entered using paddles, and that it is stored in the memory as a precursor to a macro command. The morse character for \ is six dahs.
+**UPDATE **- it turns out that the backslash character can be entered using paddles, and that it is stored in the memory as a precursor to a macro command. The morse character for \ is six dahs.
 
 ## Software Configuration
 
