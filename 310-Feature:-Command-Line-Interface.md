@@ -87,3 +87,5 @@ Where the 1 signifies tx1 and 200 is for a tail time of 200mS
 
 
 ![K3ng keyer CLI](http://radioartisan.files.wordpress.com/2011/03/k3ng-keyer-command-line-interface.png)
+
+### NOTE: if using a terminal emulation app to send serial commands to the rotator controller, the app must append a Carriage Return (CR) and a Line Feed (LF, sometimes referred to a New Line (NL)) to the sent command string.
