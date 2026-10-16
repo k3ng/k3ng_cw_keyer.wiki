@@ -3,8 +3,6 @@
 >->->->---------------------------------Look to the right for documentation and help topics ---->
 
 
-_(Like most things in the open source world, this wiki is under construction / evolving.  If you would like to volunteer to help make it better, your assistance would greatly appreciated and your name and callsign would be immortalized as a supporter of this project.)_
-
 **🚧 There's a major modernization effort underway converting the keyer's core timing to a non-blocking architecture, developed with AI assistance (Claude Code) - see [Next Generation Keyer (NextGen) Development](https://github.com/k3ng/k3ng_cw_keyer/wiki/015-Next-Generation-Keyer-(NextGen)-Development) for the goals, the milestones, and how testing is being done.**
 
 ***
