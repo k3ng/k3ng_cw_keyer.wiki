@@ -42,7 +42,6 @@ Note: Turn on carriage return if using the Arduino Serial Monitor program.
     \.     Toggle dit buffer on/off
     \-     Toggle dah buffer on/off
     \~     Reset unit
-    \;     Toggle cw send echo
     \{     QLF mode on/off
     \>     Send serial number, then increment
     \<     Send current serial number
@@ -67,9 +66,12 @@ Note: Turn on carriage return if using the Arduino Serial Monitor program.
             cat <filename>          - print filename on SD card
             pl <transmitter> <mS>   - Set PTT lead time
             pt <transmitter> <mS>   - Set PTT tail time
-            af ###                  - Set autospace timing factor; 100 = 1.00
-            pf ###                  - Set paddle echo timing factor; 100 = 1.00
+            pa <transmitter> <mS>   - Set the Active time for the sequencer (requires FEATURE_SEQUENCER)
+            pi <transmitter> <mS>   - Set the Inactive time for the sequencer (requires FEATURE_SEQUENCER)
+            af ###                  - Set autospace timing factor; 100 = 1.00   (requires FEATURE_AUTOSPACE)
+            pf ###                  - Set paddle echo timing factor; 100 = 1.00 (requires FEATURE_PADDLE_ECHO)
             comp ###                - Set keying compensation; 0 to 255 mS
+            timing                  - Lists the PTT lead/tail times for each transmitter output
     CW Keyboard: type what you want the keyer to send (all commands are preceded with a backslash ( \ )
 
 
@@ -92,8 +94,10 @@ These commands are accessed with backslash colon (Example: \\:eepromdump<return>
 
     pl [transmitter] [mS]   - Set PTT lead time
     pt [transmitter] [mS]   - Set PTT tail time
-    pa [transmitter] [mS]   - Set the Active time for the sequencer
-    pi [transmitter] [mS]   - Set the Inactive time for the sequencer
+    pa [transmitter] [mS]   - Set the Active time for the sequencer (requires FEATURE_SEQUENCER)
+    pi [transmitter] [mS]   - Set the Inactive time for the sequencer (requires FEATURE_SEQUENCER)
+    af [factor]             - Set autospace timing factor; 100 = 1.00 (requires FEATURE_AUTOSPACE)
+    pf [factor]             - Set paddle echo timing factor; 100 = 1.00 (requires FEATURE_PADDLE_ECHO)
     comp [mS]               - Set keying compensation time
     timing                  - Lists, in the terminal window, the lead and tail times on the PTT lines for each of the six possible transmitter outputs
 

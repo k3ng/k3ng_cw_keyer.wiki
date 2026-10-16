@@ -7,12 +7,15 @@ To configure the LCD display, follow these steps:
 _First_, Uncomment only one of the lines below in features files (typically keyer_features_and_options.h).  The appropriate line will depend on your display type:
 
     #define FEATURE_LCD_4BIT                // classic LCD display using 4 I/O lines
+    #define FEATURE_LCD_8BIT                // classic LCD display using 8 I/O lines
     #define FEATURE_LCD_ADAFRUIT_I2C          // Adafruit I2C LCD display using MCP23017 at addr 0x20
     #define FEATURE_LCD_ADAFRUIT_BACKPACK    // Adafruit I2C LCD Backup using MCP23008 (courtesy Josiah Ritchie, KE0BLL)
     #define FEATURE_LCD_YDv1                // YourDuino I2C LCD display with old LCM 1602 V1 ic
     #define FEATURE_LCD1602_N07DH      // http://linksprite.com/wiki/index.php5?title=16_X_2_LCD_Keypad_Shield_for_Arduino
     #define FEATURE_LCD_SAINSMART_I2C
     #define FEATURE_LCD_FABO_PCF8574
+
+Only uncomment one of these at a time.
 
 _Second_, If you are using the 4 bit LCD display, setup the I/O pins you want to use:
 
@@ -22,6 +25,15 @@ _Second_, If you are using the 4 bit LCD display, setup the I/O pins you want to
     #define lcd_d5 7
     #define lcd_d6 8
     #define lcd_d7 9
+
+If you are using **FEATURE_LCD_8BIT** instead, it's the same classic Hitachi HD44780-style LCD as 4 bit mode, just wired with 4 additional data lines instead of using the 4-bit nibble mode - use the same `lcd_rs`/`lcd_enable`/`lcd_d4`-`lcd_d7` pins above, plus:
+
+    #define lcd_d0 20
+    #define lcd_d1 21
+    #define lcd_d2 22
+    #define lcd_d3 23
+
+8 bit mode doesn't offer any functional advantage over 4 bit mode - it's simply an alternate wiring option for builders whose hardware/wiring prefers a full 8-bit parallel connection. It uses 4 more I/O pins than 4-bit mode, so it's generally only practical on pin-rich boards like the Mega2560, not the Uno/Nano.
 
 Note that the Adafruit I2C displays use pins A4 and A5 by default for interfacing as these are the hardware I2C pins.  No pin setup is required in the code when using this dispay.
 

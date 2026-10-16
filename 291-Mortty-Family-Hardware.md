@@ -1,0 +1,16 @@
+### Mortty Family Hardware
+
+The "Mortty" is a small kit-built keyer board - see [Kits and Kitting](https://github.com/k3ng/k3ng_cw_keyer/wiki/180-Kits-and-Kitting) and [http://mortty.info/mortty/mortty-assembly/](http://mortty.info/mortty/mortty-assembly/). There are several hardware profiles for different Mortty builds, all very similar to each other - pick the one matching your board and whether you've wired a speed potentiometer.
+
+All Mortty profiles are Uno/Nano-class (ATmega328), use `FEATURE_WINKEY_EMULATION` (Winkey 2 protocol, with the CLI-related options needed for N1MM+/Win-Test compatibility) as their only enabled feature by default, and have no buttons, LCD, CW decoder, or memories enabled out of the box - they're minimal Winkey-emulator builds. Paddle pins are 2 and 5, sidetone is pin 4.
+
+To compile for a Mortty, uncomment the matching `HARDWARE_*` line in `keyer_hardware.h` and edit the three corresponding `keyer_features_and_options_*.h` / `keyer_pin_settings_*.h` / `keyer_settings_*.h` files it names.
+
+* **HARDWARE_MORTTY** - the original/base profile. `tx_key_line_1`=11, `tx_key_line_2`=12, `ptt_tx_1`=13 (single radio, with PTT), potentiometer pin A0 defined but `FEATURE_POTENTIOMETER` not enabled. Its pin file also includes the extra data lines needed for 8-bit LCD wiring (see [FEATURE_LCD_8BIT](https://github.com/k3ng/k3ng_cw_keyer/wiki/330-Feature:-Display)), even though no LCD feature is enabled by default.
+* **HARDWARE_MORTTY_REGULAR** - functionally the same as the base Mortty profile; the only differences are that its pin file omits the extra 8-bit-LCD data lines (4-bit LCD wiring only, if you add an LCD) and its features file has one extra available (commented-out) option, `OPTION_N1MM_WINKEY_TAB_BUG_WORKAROUND`.
+* **HARDWARE_MORTTY_REGULAR_WITH_POTENTIOMETER** - identical to HARDWARE_MORTTY_REGULAR except `FEATURE_POTENTIOMETER` is enabled, for builds with a speed potentiometer wired to A0.
+* **HARDWARE_MORTTY_SO2R** - same features as HARDWARE_MORTTY_REGULAR, but the pin map changes: `tx_key_line_2` moves from pin 12 to pin 13, and `ptt_tx_1` is disabled (set to 0). In other words, the pin normally used for PTT on radio 1 is instead repurposed as a direct TX-key output for a second radio - two simple key lines, one per radio, no PTT and no SO2R-box switching logic. (This is different from [HARDWARE_YCCC_SO2R_MINI](https://github.com/k3ng/k3ng_cw_keyer/wiki/298-YCCC-SO2R-Mini-Hardware), which is a true SO2R controller-box profile.)
+* **HARDWARE_MORTTY_SO2R_WITH_POTENTIOMETER** - the SO2R pin map above, plus `FEATURE_POTENTIOMETER` (speed pot on A0) and two additional available-but-commented features (`FEATURE_WEB_SERVER`, `FEATURE_INTERNET_LINK`).
+* **HARDWARE_MORTTY_PICO_OVER_USB** - a Mortty variant also present in `keyer_hardware.h`, for running over a Raspberry Pi Pico's native USB connection. Not one of the originally-documented variants above, but part of the same Mortty family and worth knowing about if you're building on a Pico.
+
+The `keyer_settings_*.h` files are identical (standard defaults) across every Mortty variant - all the differences are in which features/pins are enabled, not in timing or other settings.

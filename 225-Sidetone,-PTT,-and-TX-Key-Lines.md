@@ -169,4 +169,14 @@ The pins are defined in your pins file:
 
 When activated, the keyer will hold the current PTT line active if there are characters buffered, such as when characters are typed ahead in the CLI, or if the Winkey emulation has characters buffered.  This functionality can be activated and deactivated with the \\" CLI command, or with the Winkey PINCONFIG command (bit 0), which is usually implemented in logging and contest programs with a radio button labeled PTT.
 
+### Blinking "HI" on the PTT Line
+
+If your hardware has no sidetone speaker/buzzer to audibly confirm that the keyer has booted up, you can have it blink "HI" in Morse code (`.... ..`) on the PTT line(s) instead, so an LED or relay wired to PTT gives you a visual boot confirmation.
+
+    #define OPTION_BLINK_HI_ON_PTT
+
+This fires once at boot (unless the keyer is coming up in beacon mode), independently of the normal audible "hi" sidetone - enabling `OPTION_DO_NOT_SAY_HI` does **not** suppress this, so you can have the PTT blink with or without the audible sidetone "hi", or both. Since it actually keys the PTT line(s)/relay(s) momentarily, be aware that if PTT is wired directly to a transmitter, the rig's PTT will toggle briefly during boot.
+
+A related option, `OPTION_WINKEY_BLINK_PTT_ON_HOST_OPEN`, uses the same blink mechanism to blink "HI" on PTT whenever a Winkey host opens the connection, instead of (or in addition to) at boot.
+
 (Note that prior to version 2018.04.29.01 this function was optionally compiled in using OPTION_KEEP_PTT_KEYED_WHEN_CHARS_BUFFERED.  That option has been deprecated.)

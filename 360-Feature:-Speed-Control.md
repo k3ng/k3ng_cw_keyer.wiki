@@ -25,6 +25,12 @@ Only enable this functionality if you have a potentiometer connected, otherwise 
 
 You can enable or disable this feature in the command line using the \v command.
 
+If you'd like a physical switch to control whether the potentiometer is live, rather than (or in addition to) the software `\v` toggle, define `potentiometer_enable_pin` in keyer_pin_settings.h:
+
+    #define potentiometer_enable_pin 0  // if defined, the potentiometer will be enabled only when this pin is held low; set to 0 to ignore this pin
+
+When set to a real pin number, the pot's reading is only used while that pin reads LOW - whenever it reads HIGH, the pot is ignored entirely for that check, regardless of the `\v` setting or `potentiometer_always_on`. The pin is configured as a plain input (no internal pull-up), so your circuit needs to actively drive it low to enable the pot - leaving it floating will generally leave the pot disabled. The default, `0`, ignores this pin entirely (pot behavior is controlled only by `\v`/`potentiometer_always_on` as described above).
+
 If you wish to adjust the range of the speeds available through the pot, find _initial_pot_wpm_low_value_ and _initial_pot_wpm_high_value_ in [keyer_settings.h](https://github.com/k3ng/k3ng_cw_keyer/blob/master/k3ng_keyer/keyer_settings.h). The defaults are a low of 13 and a high of 35. If you find your speed is fluctuating between values, you may want to reduce the difference between the high and low. Also note, the highest you can go will be one less than the value of the _initial_pot_wpm_high_value_ variable.
 
     #define initial_pot_wpm_low_value 13     // Potentiometer WPM fully CCW

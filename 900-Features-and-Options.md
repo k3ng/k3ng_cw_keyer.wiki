@@ -26,6 +26,7 @@ This document is a work in progress. Feel free to help by copying appropriate co
 |FEATURE_FARNSWORTH | enables the Farnsworth timing feature
 |FEATURE_DL2SBA_BANKSWITCH | Switch memory banks feature as described here: http://dl2sba.com/index.php?option=com_content&view=article&id=131:nanokeyer&catid=15:shack&Itemid=27#english
 |[FEATURE_LCD_4BIT](https://github.com/k3ng/k3ng_cw_keyer/wiki/Feature:-Display) | classic LCD disidefplay using 4 I/O lines
+|[FEATURE_LCD_8BIT](https://github.com/k3ng/k3ng_cw_keyer/wiki/330-Feature:-Display) | classic LCD display using 8 I/O lines instead of 4 - same wiring plus lcd_d0-lcd_d3
 |[FEATURE_LCD_ADAFRUIT_I2C](https://github.com/k3ng/k3ng_cw_keyer/wiki/Feature:-Display) | Adafruit I2C LCD display using MCP23017 at addr 0x20
 |[FEATURE_LCD_ADAFRUIT_BACKPACK](https://github.com/k3ng/k3ng_cw_keyer/wiki/Feature:-Display) | Adafruit I2C LCD Backup using MCP23008
 |[FEATURE_LCD_YDv1](https://github.com/k3ng/k3ng_cw_keyer/wiki/Feature:-Display) | YourDuino I2C LCD display with old LCM 1602 V1 ic
@@ -50,6 +51,9 @@ This document is a work in progress. Feel free to help by copying appropriate co
 |FEATURE_3x4_KEYPAD | using an external 3x4 keypad to play memories, keypad keys are custom programmable
 |FEATURE_SEQUENCER | enables the sequencer feature
 |[FEATURE_COMMAND_LINE_INTERFACE_ON_SECONDARY_PORT](https://github.com/k3ng/k3ng_cw_keyer/wiki/Feature:-Command-Line-Interface) | Activate the Command Line interface on the secondary serial port
+|[FEATURE_SO2R_BASE](https://github.com/k3ng/k3ng_cw_keyer/wiki/298-YCCC-SO2R-Mini-Hardware) | SO2R Box base protocol extensions for a true two-radio controller build
+|[FEATURE_SO2R_SWITCHES](https://github.com/k3ng/k3ng_cw_keyer/wiki/298-YCCC-SO2R-Mini-Hardware) | SO2R Box TX and RX switches, used with FEATURE_SO2R_BASE
+|[FEATURE_SO2R_ANTENNA](https://github.com/k3ng/k3ng_cw_keyer/wiki/298-YCCC-SO2R-Mini-Hardware) | SO2R Box antenna switching, used with FEATURE_SO2R_BASE
 
 
 | Options | Notes |
@@ -66,7 +70,9 @@ This document is a work in progress. Feel free to help by copying appropriate co
 |[OPTION_WINKEY_2_HOST_CLOSE_NO_SERIAL_PORT_RESET](https://github.com/k3ng/k3ng_cw_keyer/wiki/Feature:-Winkey) | activate this when using Winkey 2 emulation and Win-Test
 |[OPTION_WINKEY_FREQUENT_STATUS_REPORT](https://github.com/k3ng/k3ng_cw_keyer/wiki/Feature:-Winkey) | activate this to make Winkey emulation play better with RUMlog and RUMped
 |[OPTION_WINKEY_IGNORE_LOWERCASE](https://github.com/k3ng/k3ng_cw_keyer/wiki/Feature:-Winkey) | Enable for typical K1EL Winkeyer behavior (use for SkookumLogger version 1.10.14 and prior to workaround "r" bug)
-|OPTION_WINKEY_BLINK_PTT_ON_HOST_OPEN |
+|[OPTION_WINKEY_BLINK_PTT_ON_HOST_OPEN](https://github.com/k3ng/k3ng_cw_keyer/wiki/225-Sidetone,-PTT,-and-TX-Key-Lines) | blinks "HI" in Morse on the PTT line(s) when a Winkey host opens the connection
+|[OPTION_BLINK_HI_ON_PTT](https://github.com/k3ng/k3ng_cw_keyer/wiki/225-Sidetone,-PTT,-and-TX-Key-Lines) | on units that lack a sidetone speaker, blinks "HI" in Morse on the PTT line(s) at boot up, independent of OPTION_DO_NOT_SAY_HI
+|OPTION_DISABLE_SERIAL_PORT_CHECKING_WHILE_SENDING_CW | disables the extra mid-element serial port polling done during automatic sending that lets typed input interrupt the character currently being sent; enable this if you experience lockups during automatic sending, at the cost of losing that interruptibility (the option's older name, before a 2019 rename, was OPTION_ENABLE_SERIAL_PORT_CHECKING_WHILE_SENDING_CW_MAY_CAUSE_PROBLEMS - that name no longer has any effect, use this one instead)
 |OPTION_REVERSE_BUTTON_ORDER | This is mainly for the DJ0MY NanoKeyer http://nanokeyer.wordpress.com/
 |[OPTION_PROG_MEM_TRIM_TRAILING_SPACES](https://github.com/k3ng/k3ng_cw_keyer/wiki/Feature:-Command-Mode) | trim trailing spaces from memory when programming in command mode
 |OPTION_DIT_PADDLE_NO_SEND_ON_MEM_RPT | this makes dit paddle memory interruption a little smoother

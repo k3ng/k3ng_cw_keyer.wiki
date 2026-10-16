@@ -17,4 +17,5 @@ Sensing the state of the paddles is most efficiently done by directly examining 
 The benefit of directly reading the port registers is smaller code that is faster executing. With all the other functions that are being called in the main _loop()_ it is impossible to quantify what the performance improvement really is, but the resultant code size is smaller by some 340 bytes, and that is real. The reduced code size could permit the inclusion of a feature that might not otherwise fit into a Uno or Nano with their restricted memory sizes.
 
 If the option is not enabled then the code defaults to the former method of using _digitalRead(pin_to_read)_ to determine the state of the paddle pins.
- 
+
+**Note:** these options are silently ignored - no direct register read ever occurs, even if enabled - if `FEATURE_CAPACITIVE_PADDLE_PINS` or `OPTION_INVERT_PADDLE_PIN_LOGIC` is also defined, since both of those take priority and bypass the direct-read code entirely. There is also a third, competing direct-read variant, `OPTION_SAVE_MEMORY_NANOKEYER`, hardcoded for the NanoKeyer's specific pins (2, 5, 8) - only one of `OPTION_DIRECT_PADDLE_PIN_READS_UNO`, `OPTION_DIRECT_PADDLE_PIN_READS_MEGA`, and `OPTION_SAVE_MEMORY_NANOKEYER` should be enabled at a time.
