@@ -77,6 +77,12 @@ Finishes the conversion: straight key and bug-mode hold-down, the dedicated hard
 
 **What gets tested:** the same hold-down and straight-key tests as M1, now specifically after a period of silence (to exercise the PTT-lead-wait path), the dedicated straight-key pin and USB keyboard/mouse emulation if used, the timed-transmit and PTT-only memory macros, beacon mode responding promptly when told to stop mid-wait, and finally a full regression pass across everything from M1-M4 as a combined check.
 
+## What comes after the port
+
+The five milestones above are a port, not a rewrite - the goal through M5 is a keyer that does exactly what the current one does, just on a non-blocking foundation. Once all of the existing functionality has been ported and tested on real hardware, the plan is to start adding genuinely new functionality on top of that foundation.
+
+That new functionality will be AI-coded, the same way the port itself has been - K3NG directing and testing, AI doing the implementation. Pull requests from the community will also be evaluated and integrated with AI assistance, so they should no longer sit for months or years waiting on review - a problem that's affected this project in the past simply because there's one maintainer and limited time.
+
 ## Following along
 
 Development is happening on the [`next_gen_version_development`](https://github.com/k3ng/k3ng_cw_keyer/tree/next_gen_version_development) branch. Each milestone is also kept as its own isolated snapshot during development so that a regression can always be traced back to the specific milestone that introduced it.
