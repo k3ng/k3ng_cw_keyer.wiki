@@ -58,7 +58,7 @@ JG2RZF contributed Winkey emulation bug fixes, including a CTESTWIN issue and 0x
 
 Павел Бирюков (Pavel Biryukov), UA1AQC, contributed OPTION_RUSSIAN_LANGUAGE_SEND_CLI and fixed a bug with the \T memory macro.
 
-Josiah Ritchie, KE0BLL, contributed FEATURE_LCD_ADAFRUIT_BACKPACK.
+Josiah Ritchie, KE0BLL, contributed FEATURE_LCD_ADAFRUIT_BACKPACK and has also been one of the most active editors of this wiki itself (dozens of edits, including the Display, Home, and Speed Control pages, and adding the CLI reference image).
 
 Paul, K1XM, suggested a more efficient implementation used in loop_element_lengths(), fixed a contest wordspace bug, completed the manual merge of the HARDWARE_YCCC_SO2R_MINI contribution, and did various compiler warning cleanups.
 
@@ -82,7 +82,7 @@ Jack, W0XR, contributed FEATURE_4x4_KEYPAD and FEATURE_3x4_KEYPAD code.
 
 Karl, LA3FY, contributed the Norwegian CW training text.
 
-Fred, VK2EFL, has been an especially prolific contributor over the years: fixes to keypad asterisk/pound definitions, LCD display improvements in practice modes, factory reset functionality, relocating the sidetone Hz limit, the OPTION_DIRECT_PADDLE_PIN_READS_UNO direct pin read option, display fixes for FunKeyer and I2C displays, custom/personalized startup text, paddle direction parameter changes, correct/wrong-answer practice LEDs, command mode display memory handling, and multiple merged pull requests (including the SOS prosign and a command-mode screen redraw fix).
+Fred, VK2EFL, has been an especially prolific contributor over the years: fixes to keypad asterisk/pound definitions, LCD display improvements in practice modes, factory reset functionality, relocating the sidetone Hz limit, the OPTION_DIRECT_PADDLE_PIN_READS_UNO direct pin read option, display fixes for FunKeyer and I2C displays, custom/personalized startup text, paddle direction parameter changes, correct/wrong-answer practice LEDs, command mode display memory handling, and multiple merged pull requests (including the SOS prosign and a command-mode screen redraw fix). Fred has also been the single most active contributor to this wiki itself, with well over a hundred edits across nearly every page.
 
 Larry, DL6YY, fixed a bug with the \X memory macro not switching to transmitters 4, 5, or 6.
 
@@ -92,7 +92,7 @@ YU7MW fixed a bug with dit_buffer_off and dah_buffer_off not being initialized.
 
 Glen, N1XF, fixed a typo and a couple of reported GitHub issues.
 
-Larry, F6FVY, fixed a bug with automatic sending interruption.
+Larry (Laurent Haas), F6FVY, fixed a bug with automatic sending interruption and contributed to this wiki.
 
 Jeff, N0MII, fixed a compile error involving lcd_string and FunTronics FK-10 LCD pin definitions.
 
@@ -175,6 +175,10 @@ SM3GSJ, Roger, fixed a FEATURE_INTERNET_LINK lockup related to initialization or
 swalberg reported and helped fix several issues.
 
 Piotr, SP2BPD, contributed the Polish CW training text (OPTION_WORDSWORTH_POLISH) and straight key capability for CW training.
+
+Barry Hansen contributed wiki documentation on using flash memory as EEPROM.
+
+Kevin, of Somerled Design, did extensive wiki editing in 2017-2018, including substantial work on the Features and Options, Build: Configuring Your Keyer, and Speed Control pages.
 
 _**If you contributed and I’ve failed to list you above, please email me!**_
 
