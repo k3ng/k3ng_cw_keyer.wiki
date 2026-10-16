@@ -112,9 +112,9 @@ Dariusz, SP2MKI, fixed K1EL Winkey emulation bugs involving the PTT Hang Time va
 
 Rich fixed a command mode bug with the K command in ultimatic mode.
 
-Dave, G8PGO, fixed a bug with switching between CLI and Winkey at startup using the command button.
+Dave, G8PGO, fixed a bug with switching between CLI and Winkey at startup using the command button, and separately designed his own Mega2560 shield for the MegaKeyer hardware profile, used for a club build project (about 15 built).
 
-woodjrx contributed the HARDWARE_K5BCQ hardware profile.
+Joshua Wood, W0ODJ (woodjrx), contributed the HARDWARE_K5BCQ hardware profile, including designing a Mega shield and a 3D-printed base for it.
 
 federicobriata contributed to YAACWK development and a pull request adding FEATURE_COMMAND_LINE_INTERFACE_ON_SECONDARY_PORT.
 
@@ -130,7 +130,7 @@ Bob, WO6W, fixed an issue with OPTION_BLINK_HI_ON_PTT.
 
 IZ3GME contributed PIC32 Pinguino hardware support.
 
-KG6HUM contributed to using a speed input device (encoder or potentiometer) to change the command mode speed.
+Robert Campbell, KG6HUM, contributed to using a speed input device (encoder or potentiometer) to change the command mode speed, and submitted a pull request for rotary encoder command-mode speed control.
 
 SP9RQA reported and helped resolve a GitHub issue.
 
@@ -179,6 +179,12 @@ Piotr, SP2BPD, contributed the Polish CW training text (OPTION_WORDSWORTH_POLISH
 Barry Hansen contributed wiki documentation on using flash memory as EEPROM.
 
 Kevin, of Somerled Design, did extensive wiki editing in 2017-2018, including substantial work on the Features and Options, Build: Configuring Your Keyer, and Speed Control pages.
+
+Cees v.d.Laan, PA3CVI, wrote the Dutch manual (and its English translation, both linked from the Home page) and designed a PCB for the Mega2560-based K5BCQ hardware profile.
+
+Frank Waarsenburg wrote an article about the keyer project for the radioartisan Groups.io group.
+
+The following are among the many long-time members of the [radioartisan Groups.io group](https://groups.io/g/radioartisan) - the support community for this and K3NG's other Arduino ham radio projects - who have provided years of testing, troubleshooting help to other users, feedback, and general support: Fred Lodden (VK2WS), Steve (VE3RX), Robbert J. van Herksen, Joe Street, Jeff Logullo (N0MII), Sandy T, Perry Ogletree (K4PWO), Eric Christian, Spence (M0STO), Randon Loeb, Erick Schumacher, Bent Andersen, Adam (VK4GHZ), Andy Kunik, Gerhard Wesser, Bill Layer, Franck Dubuis, Terry Gaff, Robert Stephen, Moonbouncer (ON4BCB), Oguzhan Kayhan, Bill (K9HZ), Mark Elliot, Jeff (AC0C), OK4RM, James Durham, Lizeth Norman, David Quental, Tom (DF7TV), Jean-Pierre Behiels, LA1RMA, and Eric.
 
 _**If you contributed and I’ve failed to list you above, please email me!**_
 
