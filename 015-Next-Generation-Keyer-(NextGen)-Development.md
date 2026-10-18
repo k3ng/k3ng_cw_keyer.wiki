@@ -51,7 +51,7 @@ Replaces the blocking busy-wait that used to run while a dit or dah was being ke
 
 **What gets tested:** every paddle-driven keying mode - Iambic A and B squeeze behavior (including the trailing-element difference between A and B), single-element dit/dah timing at multiple speeds, Ultimatic mode, single-paddle mode, Bug mode, straight key mode, CMOS Super Keyer B timing (the most intricate part of this milestone), speed changes made mid-sending, weighting/ratio/compensation settings, and the dead-operator watchdog. PTT lead/tail time is also checked, though it isn't touched until M4 - it should behave exactly as before at this stage.
 
-**Status:** M1 is currently in hardware testing. Several real bugs have already been found and fixed this way - issues that only showed up on actual hardware, not in compilation or code review, because they depended on the exact timing of a loop that no longer blocks. That's exactly why every milestone gets tested on real hardware before moving on.
+**Status:** M1 hardware testing is complete, as of October 2026. Nine real bugs were found and fixed along the way - issues that only showed up on actual hardware, not in compilation or code review, because they depended on the exact timing of a loop that no longer blocks (plus one pre-existing, non-refactor bug in CMOS Super Keyer timing that hardware testing happened to surface). That's exactly why every milestone gets tested on real hardware before moving on. M2 hardware testing is starting next.
 
 ### M2 - Automatic/typed CW sending
 
