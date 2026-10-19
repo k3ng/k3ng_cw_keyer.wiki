@@ -60,7 +60,7 @@ A circuit board and parts kits called the [nanoKeyer](http://nanokeyer.wordpress
 * QLF / “Messy” Straight Key Emulation
 * [USB Keyboard HID](https://github.com/k3ng/k3ng_cw_keyer/wiki/340-Feature:-Keyboard-&-Mouse#usb-keyboard) (Human Interface Device) Interface (Keyer = keyboard for your computer)
 * [TX/RX Sequencer](https://github.com/k3ng/k3ng_cw_keyer/wiki/383-Feature:-Sequencer)
-* [Training Module](https://github.com/k3ng/k3ng_cw_keyer/wiki/400-CW-Training-Functionality)
+* [Training Module](https://github.com/k3ng/k3ng_cw_keyer/wiki/495-CW-Training-Functionality)
 
 ## Videos
 
