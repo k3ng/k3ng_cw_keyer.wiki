@@ -184,6 +184,8 @@ Cees v.d.Laan, PA3CVI, wrote the Dutch manual (and its English translation, both
 
 Frank Waarsenburg wrote an article about the keyer project for the radioartisan Groups.io group.
 
+OK1MLG reported and diagnosed a Winkey emulation bug (GitHub #164) where the TX_CHANGE command (1D xx) failed to switch the active transmitter, and suggested the fix.
+
 The following are among the many long-time members of the [radioartisan Groups.io group](https://groups.io/g/radioartisan) - the support community for this and K3NG's other Arduino ham radio projects - who have provided years of testing, troubleshooting help to other users, feedback, and general support: Fred Lodden (VK2WS), Steve (VE3RX), Robbert J. van Herksen, Joe Street, Jeff Logullo (N0MII), Sandy T, Perry Ogletree (K4PWO), Eric Christian, Spence (M0STO), Randon Loeb, Erick Schumacher, Bent Andersen, Adam (VK4GHZ), Andy Kunik, Gerhard Wesser, Bill Layer, Franck Dubuis, Terry Gaff, Robert Stephen, Moonbouncer (ON4BCB), Oguzhan Kayhan, Bill (K9HZ), Mark Elliot, Jeff (AC0C), OK4RM, James Durham, Lizeth Norman, David Quental, Tom (DF7TV), Jean-Pierre Behiels, LA1RMA, and Eric.
 
 _**If you contributed and I’ve failed to list you above, please email me!**_
