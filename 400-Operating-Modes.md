@@ -1,6 +1,6 @@
 ### Beacon Mode
 
-In order to have the keyer go directly into beacon mode at power up or reset and stay in beacon mode, simply ground pin 2.  This is useful for keyers that are dedicated to beacon or fox service.
+In order to have the keyer go directly into beacon mode at power up or reset and stay in beacon mode, simply ground pin 2 (the left/dit paddle pin by default). This is useful for keyers that are dedicated to beacon or fox service. If `OPTION_SWAP_BEACON_AND_STRAIGHT_KEY_BOOT_PADDLES` is enabled, this instead requires grounding the right/dah paddle pin - see [Straight Key Support](#straight-key-support) below.
 
 ### Iambic Modes
 
@@ -20,6 +20,8 @@ There are two ways to use a straight key with the keyer:
 
 Go directly into straight key mode by holding down the right (dah) paddle when powering up or power resetting. This places the keyer into straight key "pass through" mode with the dit paddle pin as the straight key contact and it is exclusively in straight key mode with very limited functionality. 
 Note: If OPTION_SAVE_MEMORY_NANOKEYER is enabled then it is not possible to go into this basic straight key mode by holding down the right (dah) paddle.
+
+If your straight key is wired to the left (dit) paddle position instead, enable `OPTION_SWAP_BEACON_AND_STRAIGHT_KEY_BOOT_PADDLES` in your `keyer_features_and_options*.h` file - this swaps the two power-up gestures, so holding the left paddle enters straight key mode and holding the right paddle enters beacon mode. (See [Beacon Mode](#beacon-mode) above.)
 
 Alternatively, activate FEATURE_STRAIGHT_KEY in features_and_options.h and define pin_straight_key in keyer_pin_settings.h . Grounding the pin with a straight key will give you straight key operation in parallel with paddle operation and still give you access to the all the normal keyer functionality. (The straight key does not work in command mode, however it can be used to program memories when used with FEATURE_STRAIGHT_KEY.)
 
