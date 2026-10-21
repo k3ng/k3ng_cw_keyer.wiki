@@ -27,7 +27,9 @@ Alternatively, activate FEATURE_STRAIGHT_KEY in features_and_options.h and defin
 
 ### Bug Mode
 
-To go into bug mode, use the command mode G command or the command line \g command.
+Bug mode emulates an old mechanical "bug" key: the dah paddle becomes a manual, straight-key-style hold (you key each dah by hand), while the dit paddle keeps sending automatic, timed dits the normal iambic way for as long as you hold it.
+
+To go into bug mode, use the command mode G command or the command line \g command. Like the other keyer modes, this setting is saved and persists across power cycles. To switch back to a fully-automatic iambic mode, use \a (Iambic A) or \b (Iambic B) - see [Iambic Modes](#iambic-modes) above.
 
 ### Ultimatic Mode
 
