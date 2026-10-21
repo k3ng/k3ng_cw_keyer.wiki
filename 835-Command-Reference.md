@@ -101,6 +101,8 @@ These commands are accessed with backslash colon (Example: \\:eepromdump<return>
     comp [mS]               - Set keying compensation time
     timing                  - Lists, in the terminal window, the lead and tail times on the PTT lines for each of the six possible transmitter outputs
 
+`\m###` / CTRL-M set the Farnsworth *character* speed, not your overall speed - it only has an effect once it's set higher than `\w###`. See [Feature: Farnsworth](https://github.com/k3ng/k3ng_cw_keyer/wiki/362-Feature:-Farnsworth) for how the two interact.
+
 
 
 # Buttons

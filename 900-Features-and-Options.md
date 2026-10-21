@@ -23,7 +23,7 @@ This document is a work in progress. Feel free to help by copying appropriate co
 |[FEATURE_CW_COMPUTER_KEYBOARD](https://github.com/k3ng/k3ng_cw_keyer/wiki/340-Feature:-Keyboard-&-Mouse) | Have an Arduino Due or Leonardo act as a USB HID (Human Interface Device) keyboard and use the paddle to "type" characters on the computer
 |FEATURE_DEAD_OP_WATCHDOG | if more than 100 consecutive elemts are sent then it is assumed the operator has gone to sleep at the key
 |FEATURE_AUTOSPACE | enables the autospace feature
-|FEATURE_FARNSWORTH | enables the Farnsworth timing feature
+|[FEATURE_FARNSWORTH](https://github.com/k3ng/k3ng_cw_keyer/wiki/362-Feature:-Farnsworth) | enables the Farnsworth timing feature
 |FEATURE_DL2SBA_BANKSWITCH | Switch memory banks feature as described here: http://dl2sba.com/index.php?option=com_content&view=article&id=131:nanokeyer&catid=15:shack&Itemid=27#english
 |[FEATURE_LCD_4BIT](https://github.com/k3ng/k3ng_cw_keyer/wiki/330-Feature:-Display) | classic LCD disidefplay using 4 I/O lines
 |[FEATURE_LCD_8BIT](https://github.com/k3ng/k3ng_cw_keyer/wiki/330-Feature:-Display) | classic LCD display using 8 I/O lines instead of 4 - same wiring plus lcd_d0-lcd_d3

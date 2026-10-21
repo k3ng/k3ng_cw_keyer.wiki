@@ -34,7 +34,7 @@ A circuit board and parts kits called the [nanoKeyer](http://nanokeyer.wordpress
 * [CMOS Super Keyer Iambic B Timing](https://github.com/k3ng/k3ng_cw_keyer/wiki/400-Operating-Modes#cmos-super-keyer-timing)
 * [Paddle reverse](https://github.com/k3ng/k3ng_cw_keyer/wiki/400-Operating-Modes#paddle-reverse)
 * [Hellschreiber mode](https://github.com/k3ng/k3ng_cw_keyer/wiki/395-Feature:-Hellschreiber) (keyboard sending, memory macro, beacon)
-* Farnsworth Timing
+* [Farnsworth Timing](https://github.com/k3ng/k3ng_cw_keyer/wiki/362-Feature:-Farnsworth)
 * Adjustable frequency sidetone
 * Sidetone disable / sidetone high/low output for keying outboard audio oscillator
 * [Command mode](https://github.com/k3ng/k3ng_cw_keyer/wiki/320-Feature:-Command-Mode) for using the paddle to change settings, program memories, etc.

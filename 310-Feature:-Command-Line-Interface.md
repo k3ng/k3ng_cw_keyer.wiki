@@ -83,6 +83,8 @@ The extended CLI commands require a space after the \\:COMMAND and between the p
 
             \:pt 1 200
 
+`\m###` sets the Farnsworth *character* speed, not your overall speed - it only has an effect once it's set higher than `\w###`. See [Feature: Farnsworth](https://github.com/k3ng/k3ng_cw_keyer/wiki/362-Feature:-Farnsworth) for how the two interact.
+
 Where the 1 signifies tx1 and 200 is for a tail time of 200mS
 
 
