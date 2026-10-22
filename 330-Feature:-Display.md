@@ -2,6 +2,14 @@
 
 This keyer supports an LCD display, either the standard commonplace Hitachi LCD display in four bit mode, the [Adafruit LCD I2C RGB shield](http://adafruit.com/products/714) & [I2C Character Backpack](https://www.adafruit.com/product/292), the [YourDuino I2C LCD display](http://arduino-info.wikispaces.com/LCD-Blue-I2C), the [Linksprite 16 X 2 LCD Keypad Shield](http://linksprite.com/wiki/index.php5?title=16_X_2_LCD_Keypad_Shield_for_Arduino), and the [FaBo LCD I2C Brick](http://fabo.io/212.html) [(library)](https://github.com/FaBoPlatform/FaBoLCD-PCF8574-Library), among others.
 
+**New to wiring an LCD?** This page covers telling the keyer *which* Arduino pins your display is connected to - it assumes the display itself is already wired up. If you're connecting a classic 16x2 (HD44780-compatible) display in 4-bit mode for the first time, these resources walk through the physical wiring (RS, Enable, D4-D7, power, ground, and the contrast potentiometer on Vo):
+
+* [Arduino's own LCD Displays tutorial](https://docs.arduino.cc/learn/electronics/lcd-displays)
+* [Arduino's LiquidCrystal library reference](https://reference.arduino.cc/reference/en/libraries/liquidcrystal/)
+* [SparkFun's Basic Character LCD Hookup Guide](https://learn.sparkfun.com/tutorials/basic-character-lcd-hookup-guide/arduino-examples-liquidcrystal-library)
+
+Once it's wired, set `lcd_rs`/`lcd_enable`/`lcd_d4`-`lcd_d7` below to match whichever Arduino pins you actually used - they don't need to match any particular tutorial's example pins.
+
 To configure the LCD display, follow these steps:
 
 _First_, Uncomment only one of the lines below in features files (typically keyer_features_and_options.h).  The appropriate line will depend on your display type:
